@@ -45204,5 +45204,12 @@
     "checked_at": "2026-11-27T17:19:06.181894+00:00",
     "frage_a": "Will PP win the Spanish election by 29-35 seats over PSOE?",
     "frage_b": "Who will win the 2026 Spain snap election? - PSOE"
+  },
+  "polymarket:7104895__predictit:8152:31932": {
+    "same_event": false,
+    "reason": "UMGEKEHRTE POLARITÄT: 'runner-up' vs. 'will win' – unterschiedliche Polarität, nicht exakt gegensätz",
+    "checked_at": "2026-11-30T17:05:16.222043+00:00",
+    "frage_a": "Glenn Youngkin Republican nomination odds runner-up on December 31?",
+    "frage_b": "Who will win the 2028 Republican presidential nomination? - Glenn Youngkin"
   }
 }
