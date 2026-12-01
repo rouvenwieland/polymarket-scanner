@@ -45225,5 +45225,12 @@
     "checked_at": "2026-12-01T00:58:11.947400+00:00",
     "frage_a": "Will David Lisnard win the 2027 French presidential election?",
     "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "kalshi:KXWTIH-26DEC0101-T81.89__polymarket:7474230": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse (Meta-Aktie vs. Ölpreis)",
+    "checked_at": "2026-12-01T05:01:25.563426+00:00",
+    "frage_a": "Will Meta (META) close above $650 on December 1?",
+    "frage_b": "Will the WTI Oil close price be above 81.89 USD/barrel on December 01, 2026 at 1:00 AM ET? - Above $81.89"
   }
 }
