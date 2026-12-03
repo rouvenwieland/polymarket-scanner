@@ -45337,5 +45337,12 @@
     "checked_at": "2026-12-03T09:07:46.377223+00:00",
     "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Nouvelle-Aquitaine?",
     "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7538732__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Unterschiedliche Gebietskörperschaften (Provence-Alpes-Côte d'Azur vs. gesamte Wahl, und nicht alle ",
+    "checked_at": "2026-12-03T17:12:56.781929+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Provence-Alpes-Côte d'Azur?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
   }
 }
