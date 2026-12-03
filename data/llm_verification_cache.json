@@ -45316,5 +45316,26 @@
     "checked_at": "2026-12-02T17:02:50.516809+00:00",
     "frage_a": "Will Alex Pretti rank in Google’s Top 5 Most Searched Passings in the US of 2026?",
     "frage_b": "Will Christa Pike be the #Top 5 rank on Google’s Year in Search 2026 Global – People list?"
+  },
+  "polymarket:7104765__predictit:8171:32024": {
+    "same_event": false,
+    "reason": "Different event scope: one asks about Rubio being odds leader (a market metric), the other about him",
+    "checked_at": "2026-12-03T09:07:46.377223+00:00",
+    "frage_a": "Marco Rubio 2028 presidential odds leader on December 31?",
+    "frage_b": "Who will win the 2028 US presidential election? - Marco Rubio"
+  },
+  "polymarket:7538735__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Different geographic scope: one is specific to Provence-Alpes-Côte d'Azur, the other is national",
+    "checked_at": "2026-12-03T09:07:46.377223+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Provence-Alpes-Côte d'Azur?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7538710__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Different geographic scope: one is specific to Nouvelle-Aquitaine, the other is national",
+    "checked_at": "2026-12-03T09:07:46.377223+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Nouvelle-Aquitaine?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
   }
 }
