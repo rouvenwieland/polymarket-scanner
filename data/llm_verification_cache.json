@@ -45344,5 +45344,19 @@
     "checked_at": "2026-12-03T17:12:56.781929+00:00",
     "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Provence-Alpes-Côte d'Azur?",
     "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7538623__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise: Auvergne-Rhône-Alpes vs. Bourgogne-Franche-Comté",
+    "checked_at": "2026-12-04T05:03:08.397645+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Auvergne-Rhône-Alpes?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7538658__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise: Auvergne-Rhogne-Alpes vs. Bourgogne-Franche-Comté",
+    "checked_at": "2026-12-04T05:03:08.397645+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Bourgogne-Franche-Comté?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
   }
 }
