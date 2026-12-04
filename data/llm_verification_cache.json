@@ -45358,5 +45358,61 @@
     "checked_at": "2026-12-04T05:03:08.397645+00:00",
     "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Bourgogne-Franche-Comté?",
     "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "kalshi:KXWTIH-26DEC0404-T81.39__polymarket:7557743": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse (Meta vs. WTI-Oil), keine gemeinsame Entität",
+    "checked_at": "2026-12-04T09:20:04.827178+00:00",
+    "frage_a": "Will Meta (META) close above $650 on December 4?",
+    "frage_b": "Will the WTI Oil close price be above 81.39 USD/barrel on December 04, 2026 at 4:00 AM ET? - Above $81.39"
+  },
+  "kalshi:KXBTCD-26DEC0417-T47999.99__polymarket:7570218": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kryptowährungen (Bitcoin vs. Bitcoin, aber unterschiedliche Preise und Zeitpunkte)",
+    "checked_at": "2026-12-04T09:20:04.827178+00:00",
+    "frage_a": "Will Bitcoin dip to $50,000 on December 4?",
+    "frage_b": "Bitcoin price on Dec 4, 2026? - $48,000 or above"
+  },
+  "kalshi:KXBTCD-26DEC0417-T47399.99__polymarket:7572105": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kryptowährungen (Bitcoin vs. Bitcoin, aber unterschiedliche Preise und Zeitpunkte)",
+    "checked_at": "2026-12-04T09:20:04.827178+00:00",
+    "frage_a": "Bitcoin above 50,400 on December 4, 4AM ET?",
+    "frage_b": "Bitcoin price on Dec 4, 2026? - $47,400 or above"
+  },
+  "kalshi:KXBTCD-26DEC0417-T47399.99__polymarket:7425125": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kryptowährungen (Ethereum vs. Bitcoin)",
+    "checked_at": "2026-12-04T09:20:04.827178+00:00",
+    "frage_a": "Will the price of Ethereum be above $1,400 on December 5?",
+    "frage_b": "Bitcoin price on Dec 4, 2026? - $47,400 or above"
+  },
+  "kalshi:KXBTCD-26DEC0417-T47499.99__polymarket:7397522": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kryptowährungen (Ethereum vs. Bitcoin)",
+    "checked_at": "2026-12-04T09:20:04.827178+00:00",
+    "frage_a": "Will the price of Ethereum be above $1,500 on December 4?",
+    "frage_b": "Bitcoin price on Dec 4, 2026? - $47,500 or above"
+  },
+  "kalshi:KXBTCD-26DEC0417-T48699.99__polymarket:7477754": {
+    "same_event": false,
+    "reason": "Different assets (Bitcoin vs. Bitcoin), different dates (Dec 7 vs. Dec 4, 2026), different price hor",
+    "checked_at": "2026-12-04T09:20:04.827178+00:00",
+    "frage_a": "Will the price of Bitcoin be above $50,000 on December 7?",
+    "frage_b": "Bitcoin price on Dec 4, 2026? - $48,700 or above"
+  },
+  "kalshi:KXBTCD-26DEC0417-T47299.99__polymarket:7505457": {
+    "same_event": false,
+    "reason": "Different assets (Ethereum vs. Bitcoin), different dates (Dec 8 vs. Dec 4, 2026)",
+    "checked_at": "2026-12-04T09:20:04.827178+00:00",
+    "frage_a": "Will the price of Ethereum be above $1,300 on December 8?",
+    "frage_b": "Bitcoin price on Dec 4, 2026? - $47,300 or above"
+  },
+  "kalshi:KXBTCD-26DEC0417-T48599.99__polymarket:7505466": {
+    "same_event": false,
+    "reason": "Different assets (Bitcoin vs. Bitcoin), different dates (Dec 8 vs. Dec 4, 2026), different price r",
+    "checked_at": "2026-12-04T09:20:04.827178+00:00",
+    "frage_a": "Will the price of Bitcoin be between $60,000 and $62,000 on December 8?",
+    "frage_b": "Bitcoin price on Dec 4, 2026? - $48,600 or above"
   }
 }
