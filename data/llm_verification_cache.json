@@ -45414,5 +45414,19 @@
     "checked_at": "2026-12-04T09:20:04.827178+00:00",
     "frage_a": "Will the price of Bitcoin be between $60,000 and $62,000 on December 8?",
     "frage_b": "Bitcoin price on Dec 4, 2026? - $48,600 or above"
+  },
+  "kalshi:KXWTIH-26DEC0417-T81.19__polymarket:7557740": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse (Meta vs. WTI Oil), verschiedene Aktien/Produkte",
+    "checked_at": "2026-12-04T21:24:29.020530+00:00",
+    "frage_a": "Will Meta (META) close above $630 on December 4?",
+    "frage_b": "Will the WTI Oil close price be above 81.19 USD/barrel on December 04, 2026 at 5:00 PM ET? - Above $81.19"
+  },
+  "kalshi:KXWTIH-26DEC0417-T81.19__polymarket:7574778": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse (Meta vs. WTI Oil), verschiedene Aktien/Produkte",
+    "checked_at": "2026-12-04T21:24:29.020530+00:00",
+    "frage_a": "Will Meta (META) close above $650 on December 7?",
+    "frage_b": "Will the WTI Oil close price be above 81.19 USD/barrel on December 04, 2026 at 5:00 PM ET? - Above $81.19"
   }
 }
