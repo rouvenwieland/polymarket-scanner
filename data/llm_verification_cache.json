@@ -45428,5 +45428,12 @@
     "checked_at": "2026-12-04T21:24:29.020530+00:00",
     "frage_a": "Will Meta (META) close above $650 on December 7?",
     "frage_b": "Will the WTI Oil close price be above 81.19 USD/barrel on December 04, 2026 at 5:00 PM ET? - Above $81.19"
+  },
+  "polymarket:7122155__predictit:9099:36391": {
+    "same_event": false,
+    "reason": "UMGEKEHRTE POLARITÄT: 'Will Brandon Presley be the Democratic nominee?' vs. 'Which party will win?'",
+    "checked_at": "2026-12-05T01:13:48.292994+00:00",
+    "frage_a": "Will Brandon Presley be the Democratic nominee for Mississippi Governor?",
+    "frage_b": "Which party will win the 2027 Mississippi governor election? - Democratic"
   }
 }
