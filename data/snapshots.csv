@@ -17347,3 +17347,36 @@ timestamp,market_id,frage,slug,yes_preis,no_preis,summe,volumen,liquiditaet,end_
 2026-12-05T19:47:08.064174+01:00,7607411,Exact Score: ASD Pineto Calcio 1 - 5 SEF Torres Sassari?,serc-pin-tor-2026-12-12-exact-score-1-5,0.47,0.525,0.995,0.0,5.1275,2026-12-12T13:30:00Z,schaetzung
 2026-12-05T19:47:08.064174+01:00,7611162,Exact Score: Cheltenham Town FC 0 - 5 Crewe Alexandra FC?,el2-che-cre-2026-12-12-exact-score-0-5,0.475,0.52,0.995,0.0,6.3999,2026-12-12T15:00:00Z,schaetzung
 2026-12-05T19:47:08.064174+01:00,7612269,Spread: Cosenza Calcio (-2.5),serc-cas-cos-2026-12-12-spread-away-2pt5,0.49,0.505,0.995,0.0,11.1999,2026-12-12T16:30:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,3459650,Lingfield FC vs. Corinthian FC: Team to Take First Corner,efa-lin-cor-2026-08-12-first-corner,0.5,0.495,0.995,0.0,0.5,2026-08-12T19:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,3459719,Aylesbury United FC vs. Flackwell Heath FC: O/U 10.5 Total Corners,efa-ayu-fla-2026-08-12-corners-total-10pt5,0.5,0.495,0.995,0.0,0.0,2026-08-12T18:45:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,4283845,Antigua GFC vs. CSD Municipal: 2nd Half O/U 4.5 Total Corners,gtm-ant-mun-2026-09-19-corners-second-half-total-4pt5,0.5,0.005,0.505,0.0,0.0,2026-10-09T01:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,4416705,Cambridge City FC vs. Buckhurst Hill FC: O/U 12.5 Total Corners,efa-cam2-buc1-2026-09-19-corners-total-12pt5,0.5,0.495,0.995,0.0,0.0,2026-09-19T14:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,4582943,CSD Cobán Imperial vs. Aurora FC: 1st Half O/U 4.5 Total Corners,gtm-cob-aur-2026-09-27-corners-first-half-total-4pt5,0.5,0.005,0.505,0.0,0.0,2026-09-27T19:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,4754374,CSD Mixco vs. CSD Municipal: CSD Municipal O/U 5.5 Corners,gtm-mix-mun-2026-10-03-corners-team-away-5pt5,0.5,0.495,0.995,0.0,0.0,2026-10-21T21:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,4787382,Comunicaciones FC vs. CSD Suchitepéquez: 2nd Half O/U 4.5 Total Corners,gtm-com-suc-2026-10-04-corners-second-half-total-4pt5,0.005,0.5,0.505,0.0,0.0,2026-10-05T01:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,4847535,Weymouth FC vs. South East Dons FC: Weymouth FC O/U 4.5 Corners,efa-wey-sed-2026-10-03-corners-team-home-4pt5,0.495,0.5,0.995,0.0,0.0,2026-10-03T14:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,5940594,Asian Table Tennis Championships: Zeyad Aldmaisy vs Talgat Sagyndykov,wtt-aldmais-sagyndy-2026-10-20,0.495,0.5,0.995,0.0,0.0,2026-10-27T11:45:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7265893,Plymouth Parkway FC vs. Barnet FC: Plymouth Parkway FC O/U 3.5,efa-plp-bar2-2026-12-06-team-total-home-3pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-06T17:30:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7506354,2H Spread: Eagles (-20.5),nfl-ind-phi-2026-12-13-2h-spread-home-20pt5,0.5,0.49,0.99,2604.0,0.0,2026-12-13T18:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7508093,2H Spread: Ravens (-9.5),nfl-tb-bal-2026-12-13-2h-spread-home-9pt5,0.505,0.49,0.995,2246.0,1.55,2026-12-13T18:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7545623,Odisha FC vs. SC Delhi: O/U 5.5,isp-ddy-hfc-2026-12-16-total-5pt5,0.49,0.505,0.995,0.0,1.35,2026-12-16T14:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7559262,FC Botoşani vs. FC Universitatea Cluj: FC Botoşani O/U 4.5,rou1-fcb-fuc-2026-12-06-team-total-home-4pt5,0.485,0.51,0.995,0.0,1.2,2026-12-06T15:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7566460,Bengaluru FC vs. East Bengal FC: Bengaluru FC O/U 2.5,isp-ben-ebe-2026-12-17-team-total-home-2pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-17T14:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7568059,CD Antofagasta vs. San Marcos de Arica: O/U 7.5,chl2-ant-sma-2026-12-06-total-7pt5,0.49,0.505,0.995,0.0,1.35,2026-12-06T23:30:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7572330,PSV vs. SBV Vitesse: SBV Vitesse O/U 5.5,nlc-psv-vit-2026-12-16-team-total-away-5pt5,0.485,0.51,0.995,0.0,1.2,2026-12-16T20:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7574740,Ethereum ETF Flows on December 8?,ethereum-etf-flows-on-december-8-2026,0.495,0.5,0.995,0.0,0.2,2026-12-08T23:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7584682,OGC Nice vs. Racing Club de Lens: O/U 8.5,fl1-ogc-rcl-2026-12-12-total-8pt5,0.49,0.505,0.995,0.0,1.3498,2026-12-12T19:45:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7588155,UC Sampdoria vs. Modena FC 2018: UC Sampdoria O/U 4.5,itsb-sam-mod-2026-12-08-team-total-home-4pt5,0.485,0.51,0.995,0.0,1.2,2026-12-08T18:30:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7596991,Notre Dame Fighting Irish vs. USC Trojans (W),cwbb-nd-usc-2026-12-19,0.495,0.5,0.995,0.0,0.2,2026-12-20T04:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7600113,FK Termez Surkhon vs. FK Kokand 1912: O/U 6.5,uzb1-fkt-kkd-2026-12-06-total-6pt5,0.49,0.505,0.995,0.0,1.35,2026-12-06T09:30:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7602961,Wydad Sportif Témara vs. Fath Union Sport: Fath Union Sport O/U 5.5,mar1-wst-fus-2026-12-11-team-total-away-5pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-11T20:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7606840,Set 1 Winner: Hiroki Moriya vs Florent Bax,atp-moriya-bax-2026-12-07-first-set-winner-Moriya-vs-Bax,0.49,0.5,0.99,0.0,30.0,2026-12-15T03:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7606896,Set 2 Winner: Ognjen Milic vs Robert Strombachs,atp-milic-stromba-2026-12-07-set-2-winner-Milic-vs-Strombachs,0.49,0.5,0.99,0.0,30.0,2026-12-15T03:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7608021,Map 2 Total Rounds: Over/Under 21.5,val-ele-mafios-2026-12-05-game2-round-total-21pt5,0.5,0.495,0.995,0.0,0.0,2026-12-06T02:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7612269,Spread: Cosenza Calcio (-2.5),serc-cas-cos-2026-12-12-spread-away-2pt5,0.49,0.505,0.995,0.0,11.1999,2026-12-12T16:30:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7612829,Parma Calcio 1913 vs. ACF Fiorentina: Parma Calcio 1913 O/U 4.5,sea-par-fio-2026-12-13-team-total-home-4pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-13T17:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7613232,Exact Score: AS Ostiamare 0 - 4 Campobasso FC?,serc-ost-cam-2026-12-12-exact-score-0-4,0.455,0.54,0.9950000000000001,0.0,6.1395,2026-12-12T16:30:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7614234,Vasa vs. Fernandez: Match O/U 23.5,atp-vas-fernan-2026-12-06-match-total-23pt5,0.485,0.51,0.995,0.0,11.1997,2026-12-13T11:20:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7616765,Martin vs. Debru: Match O/U 22.5,atp-mar-debru-2026-12-08-match-total-22pt5,0.485,0.51,0.995,0.0,11.1997,2026-12-15T09:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7618273,Set 1 Winner: Matisse Bobichon vs Daniel Rincon,atp-bobicho-rincon-2026-12-08-first-set-winner-Bobichon-vs-Rincon,0.5,0.49,0.99,0.0,60.0,2026-12-15T09:00:00Z,schaetzung
+2026-12-05T22:47:10.906253+01:00,7618297,Arnaboldi vs. Miyoshi: Match O/U 22.5,atp-arnabol-miyoshi-2026-12-08-match-total-22pt5,0.485,0.51,0.995,0.0,11.1997,2026-12-15T09:00:00Z,schaetzung
