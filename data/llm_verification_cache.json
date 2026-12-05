@@ -45435,5 +45435,12 @@
     "checked_at": "2026-12-05T01:13:48.292994+00:00",
     "frage_a": "Will Brandon Presley be the Democratic nominee for Mississippi Governor?",
     "frage_b": "Which party will win the 2027 Mississippi governor election? - Democratic"
+  },
+  "polymarket:561284__predictit:8171:32018": {
+    "same_event": false,
+    "reason": "Different candidates specified; Frage A is general, Frage B specifies JD Vance",
+    "checked_at": "2026-12-05T21:04:50.522241+00:00",
+    "frage_a": "Will Abdul El-Sayed win the 2028 US Presidential Election?",
+    "frage_b": "Who will win the 2028 US presidential election? - JD Vance"
   }
 }
