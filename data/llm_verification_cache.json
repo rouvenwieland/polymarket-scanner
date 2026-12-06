@@ -45442,5 +45442,12 @@
     "checked_at": "2026-12-05T21:04:50.522241+00:00",
     "frage_a": "Will Abdul El-Sayed win the 2028 US Presidential Election?",
     "frage_b": "Who will win the 2028 US presidential election? - JD Vance"
+  },
+  "polymarket:7538720__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wettarten: Frage A fragt nach dem Sieg in der ersten Runde in einem bestimmten Wahl",
+    "checked_at": "2026-12-06T04:56:01.739347+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Occitanie?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
   }
 }
