@@ -45456,5 +45456,12 @@
     "checked_at": "2026-12-06T13:07:05.019456+00:00",
     "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Nouvelle-Aquitaine?",
     "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7538686__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wettarten: Frage A fragt nach den meisten Stimmen in der ersten Runde in einem spez",
+    "checked_at": "2026-12-06T17:02:37.016995+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Grand Est?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
   }
 }
