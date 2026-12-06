@@ -28,7 +28,7 @@
         "letzter_kurs": 0.0,
         "fee_gezahlt": 0.00163,
         "geldkurs": 0.0,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00"
+        "geprueft": "2026-12-06T03:37:28.148138+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -40,7 +40,7 @@
         "letzter_kurs": 0.03,
         "fee_gezahlt": 0.0,
         "geldkurs": 0.03,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00",
+        "geprueft": "2026-12-06T03:37:28.148138+01:00",
         "status_api": "Open"
       },
       "alarm_quittiert_bis": "2026-11-20T00:00:00+00:00",
@@ -68,7 +68,7 @@
         "letzter_kurs": 0.0,
         "fee_gezahlt": 0.05033,
         "geldkurs": 0.0,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00"
+        "geprueft": "2026-12-06T03:37:28.148138+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -80,7 +80,7 @@
         "letzter_kurs": 0.89,
         "fee_gezahlt": 0.0,
         "geldkurs": 0.89,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00",
+        "geprueft": "2026-12-06T03:37:28.148138+01:00",
         "status_api": "Open"
       }
     },
@@ -103,10 +103,10 @@
         "ausgang": "Ja",
         "end_date": "2027-01-01T04:59:00Z",
         "einstandskurs": 0.15,
-        "letzter_kurs": 0.056,
+        "letzter_kurs": 0.055,
         "fee_gezahlt": 0.0807,
-        "geldkurs": 0.056,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00"
+        "geldkurs": 0.055,
+        "geprueft": "2026-12-06T03:37:28.148138+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -118,7 +118,7 @@
         "letzter_kurs": 0.98,
         "fee_gezahlt": 0.0,
         "geldkurs": 0.98,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00",
+        "geprueft": "2026-12-06T03:37:28.148138+01:00",
         "status_api": "Open"
       }
     },
@@ -144,7 +144,7 @@
         "letzter_kurs": 0.002,
         "fee_gezahlt": 0.00271,
         "geldkurs": 0.002,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00"
+        "geprueft": "2026-12-06T03:37:28.148138+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -157,7 +157,7 @@
         "fee_gezahlt": 0.0,
         "status_api": "Open",
         "geldkurs": 0.93,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00"
+        "geprueft": "2026-12-06T03:37:28.148138+01:00"
       }
     },
     {
@@ -182,7 +182,7 @@
         "letzter_kurs": 0.06,
         "fee_gezahlt": 0.07525,
         "geldkurs": 0.06,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00"
+        "geprueft": "2026-12-06T03:37:28.148138+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -195,7 +195,7 @@
         "fee_gezahlt": 0.0,
         "status_api": "Closed",
         "geldkurs": 0.8,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00",
+        "geprueft": "2026-12-06T03:37:28.148138+01:00",
         "letzter_handelskurs": 0.16
       }
     },
@@ -221,7 +221,7 @@
         "letzter_kurs": 0.002,
         "fee_gezahlt": 0.0383,
         "geldkurs": 0.002,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00"
+        "geprueft": "2026-12-06T03:37:28.148138+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -234,7 +234,7 @@
         "fee_gezahlt": 0.0,
         "status_api": "Closed",
         "geldkurs": 0.99,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00",
+        "geprueft": "2026-12-06T03:37:28.148138+01:00",
         "letzter_handelskurs": 0.01
       }
     },
@@ -257,10 +257,10 @@
         "ausgang": "Nein",
         "end_date": "2026-11-04T04:59:00Z",
         "einstandskurs": 0.08,
-        "letzter_kurs": 0.014000000000000012,
+        "letzter_kurs": 0.013000000000000012,
         "fee_gezahlt": 0.04381,
-        "geldkurs": 0.014000000000000012,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00"
+        "geldkurs": 0.013000000000000012,
+        "geprueft": "2026-12-06T03:37:28.148138+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -273,7 +273,7 @@
         "fee_gezahlt": 0.0,
         "status_api": "Closed",
         "geldkurs": 0.99,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00",
+        "geprueft": "2026-12-06T03:37:28.148138+01:00",
         "letzter_handelskurs": 0.99
       }
     },
@@ -299,7 +299,7 @@
         "letzter_kurs": 0.004,
         "fee_gezahlt": 0.0055,
         "geldkurs": 0.004,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00"
+        "geprueft": "2026-12-06T03:37:28.148138+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -312,7 +312,7 @@
         "fee_gezahlt": 0.0,
         "status_api": "Open",
         "geldkurs": 0.9,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00"
+        "geprueft": "2026-12-06T03:37:28.148138+01:00"
       }
     },
     {
@@ -337,7 +337,7 @@
         "letzter_kurs": 0.005,
         "fee_gezahlt": 0.00208,
         "geldkurs": 0.005,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00"
+        "geprueft": "2026-12-06T03:37:28.148138+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -350,7 +350,7 @@
         "fee_gezahlt": 0.0,
         "status_api": "Open",
         "geldkurs": 0.95,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00"
+        "geprueft": "2026-12-06T03:37:28.148138+01:00"
       }
     },
     {
@@ -372,10 +372,10 @@
         "ausgang": "Ja",
         "end_date": "2026-12-31T17:00:00Z",
         "einstandskurs": 0.050100900000000004,
-        "letzter_kurs": 0.119,
+        "letzter_kurs": 0.12,
         "fee_gezahlt": 0.02645,
-        "geldkurs": 0.119,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00"
+        "geldkurs": 0.12,
+        "geprueft": "2026-12-06T03:37:28.148138+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -388,7 +388,7 @@
         "fee_gezahlt": 0.0,
         "status_api": "Open",
         "geldkurs": 0.66,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00"
+        "geprueft": "2026-12-06T03:37:28.148138+01:00"
       }
     },
     {
@@ -410,10 +410,10 @@
         "ausgang": "Ja",
         "end_date": "2027-04-19T03:59:00Z",
         "einstandskurs": 0.222,
-        "letzter_kurs": 0.321,
+        "letzter_kurs": 0.328,
         "fee_gezahlt": 0.12337,
-        "geldkurs": 0.321,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00"
+        "geldkurs": 0.328,
+        "geprueft": "2026-12-06T03:37:28.148138+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -426,7 +426,7 @@
         "fee_gezahlt": 0.0,
         "status_api": "Open",
         "geldkurs": 0.66,
-        "geprueft": "2026-12-06T02:03:12.545329+01:00"
+        "geprueft": "2026-12-06T03:37:28.148138+01:00"
       }
     }
   ],
