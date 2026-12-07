@@ -45484,5 +45484,12 @@
     "checked_at": "2026-12-07T04:56:14.890369+00:00",
     "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Centre-Val de Loire?",
     "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7107374__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "UMGEKEHRTE POLARITÄT: 'leader' vs. 'will win' - unterschiedliche Ausprägungen des Ereignisses, nicht",
+    "checked_at": "2026-12-07T13:06:55.616058+00:00",
+    "frage_a": "Marine Le Pen French presidential odds leader on December 31?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
   }
 }
