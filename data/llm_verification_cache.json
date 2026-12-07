@@ -45477,5 +45477,12 @@
     "checked_at": "2026-12-07T01:03:40.358962+00:00",
     "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Centre-Val de Loire?",
     "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7538672__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wettarten: Frage A fragt nach dem Sieg in der ersten Runde in einem bestimmten Wahl",
+    "checked_at": "2026-12-07T04:56:14.890369+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Centre-Val de Loire?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
   }
 }
