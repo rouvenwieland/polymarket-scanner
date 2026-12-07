@@ -45463,5 +45463,19 @@
     "checked_at": "2026-12-06T17:02:37.016995+00:00",
     "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Grand Est?",
     "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7538706__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different electoral regions (Normandie vs. Centre-Val de Loire)",
+    "checked_at": "2026-12-07T01:03:40.358962+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Normandie?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7538674__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different electoral regions (Normandie vs. Centre-Val de Loire)",
+    "checked_at": "2026-12-07T01:03:40.358962+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Centre-Val de Loire?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
   }
 }
