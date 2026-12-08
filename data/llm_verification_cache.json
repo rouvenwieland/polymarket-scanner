@@ -45505,5 +45505,12 @@
     "checked_at": "2026-12-07T21:11:25.430933+00:00",
     "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Auvergne-Rhône-Alpes?",
     "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7107381__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "UMGEKEHRTE POLARITÄT: 'runner-up' vs. 'will win' – unterschiedliche Polarität, nicht identisch",
+    "checked_at": "2026-12-08T05:03:51.896700+00:00",
+    "frage_a": "Jean-Luc Mélenchon French presidential odds runner-up on December 31?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
   }
 }
