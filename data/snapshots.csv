@@ -18149,3 +18149,39 @@ timestamp,market_id,frage,slug,yes_preis,no_preis,summe,volumen,liquiditaet,end_
 2026-12-08T19:47:20.991586+01:00,7665637,Lukianevych Valerii vs. Melnyk Vadym,setkameua-valerii-vady-2026-12-08,0.925,0.07,0.9950000000000001,0.0,2836.52,2026-12-15T18:35:00Z,schaetzung
 2026-12-08T19:47:20.991586+01:00,7677878,FK Csíkszereda Miercurea Ciuc vs. FCV Farul Constanţa: FK Csíkszereda Miercurea Ciuc O/U 5.5,rou1-fcm-ffc-2026-12-12-team-total-home-5pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-12T12:30:00Z,schaetzung
 2026-12-08T19:47:20.991586+01:00,7686904,Set 1 Winner: Daniel de Jonge vs Carl Overbeck,atp-jonge-overbec-2026-12-09-first-set-winner-Jonge-vs-Overbeck,0.49,0.5,0.99,0.0,30.0,2026-12-16T13:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,3459650,Lingfield FC vs. Corinthian FC: Team to Take First Corner,efa-lin-cor-2026-08-12-first-corner,0.5,0.495,0.995,0.0,0.5,2026-08-12T19:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,3459719,Aylesbury United FC vs. Flackwell Heath FC: O/U 10.5 Total Corners,efa-ayu-fla-2026-08-12-corners-total-10pt5,0.5,0.495,0.995,0.0,0.0,2026-08-12T18:45:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,4283845,Antigua GFC vs. CSD Municipal: 2nd Half O/U 4.5 Total Corners,gtm-ant-mun-2026-09-19-corners-second-half-total-4pt5,0.5,0.005,0.505,0.0,0.0,2026-10-09T01:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,4582943,CSD Cobán Imperial vs. Aurora FC: 1st Half O/U 4.5 Total Corners,gtm-cob-aur-2026-09-27-corners-first-half-total-4pt5,0.5,0.005,0.505,0.0,0.0,2026-09-27T19:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,4754374,CSD Mixco vs. CSD Municipal: CSD Municipal O/U 5.5 Corners,gtm-mix-mun-2026-10-03-corners-team-away-5pt5,0.5,0.495,0.995,0.0,0.0,2026-10-21T21:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,4787382,Comunicaciones FC vs. CSD Suchitepéquez: 2nd Half O/U 4.5 Total Corners,gtm-com-suc-2026-10-04-corners-second-half-total-4pt5,0.005,0.5,0.505,0.0,0.0,2026-10-05T01:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,4847535,Weymouth FC vs. South East Dons FC: Weymouth FC O/U 4.5 Corners,efa-wey-sed-2026-10-03-corners-team-home-4pt5,0.495,0.5,0.995,0.0,0.0,2026-10-03T14:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,5940594,Asian Table Tennis Championships: Zeyad Aldmaisy vs Talgat Sagyndykov,wtt-aldmais-sagyndy-2026-10-20,0.495,0.5,0.995,0.0,0.0,2026-10-27T11:45:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7431657,FC Bayern München vs. SK Slavia Praha: 1st Half O/U 4.5 Total Corners,ucl-bay-slp-2026-12-08-corners-first-half-total-4pt5,0.505,0.4945,0.9995,111.29420200000001,2.9999,2026-12-08T20:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7432422,AEK vs. Galatasaray SK: AEK O/U 4.5,ucl-aek1-gal-2026-12-08-team-total-home-4pt5,0.22,0.775,0.995,0.0,70.03,2026-12-08T20:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7480118,AZ vs. SK Puntigamer Sturm Graz: SK Puntigamer Sturm Graz O/U 5.5,uel-az-stu1-2026-12-10-team-total-away-5pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-10T17:45:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7480322,Stade Rennais FC 1901 vs. GNK Dinamo Zagreb: GNK Dinamo Zagreb O/U 5.5,uel-ren1-din-2026-12-10-team-total-away-5pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-10T17:45:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7489053,Exact Score: FC Thun 3 - 3 KAA Gent?,col-thu-gen-2026-12-10-exact-score-3-3,0.0415,0.958,0.9994999999999999,0.0,1271.68624,2026-12-10T20:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7490192,Exact Score: AFC Bournemouth 1 - 5 FC Viktoria Plzeň?,uel-bou-plz-2026-12-10-exact-score-1-5,0.1315,0.865,0.9964999999999999,0.0,445.91277,2026-12-10T20:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7507663,Falcons vs. Browns: 3Q O/U 14.5,nfl-atl-cle-2026-12-13-3q-total-14pt5,0.5,0.495,0.995,0.0,2.5,2026-12-13T18:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7545623,Odisha FC vs. SC Delhi: O/U 5.5,isp-ddy-hfc-2026-12-16-total-5pt5,0.49,0.505,0.995,0.0,1.35,2026-12-16T14:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7566460,Bengaluru FC vs. East Bengal FC: Bengaluru FC O/U 2.5,isp-ben-ebe-2026-12-17-team-total-home-2pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-17T14:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7572330,PSV vs. SBV Vitesse: SBV Vitesse O/U 5.5,nlc-psv-vit-2026-12-16-team-total-away-5pt5,0.485,0.51,0.995,0.0,1.2,2026-12-16T20:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7574740,Ethereum ETF Flows on December 8?,ethereum-etf-flows-on-december-8-2026,0.495,0.5,0.995,0.0,0.2,2026-12-08T23:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7612269,Spread: Cosenza Calcio (-2.5),serc-cas-cos-2026-12-12-spread-away-2pt5,0.49,0.505,0.995,0.0,11.1999,2026-12-12T16:30:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7614511,1st Half Spread: Real Sociedad de Fútbol (-1.5),lal-rso-get-2026-12-13-first-half-spread-home-1pt5,0.085,0.855,0.94,0.0,63.45,2026-12-13T17:30:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7618619,SSC Napoli vs. AC Milan: SSC Napoli O/U 3.5,sea-nap-mil-2026-12-13-team-total-home-3pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-13T19:45:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7630239,Salford City FC vs. Colchester United FC: O/U 8.5,el2-sal-col-2026-12-12-total-8pt5,0.49,0.505,0.995,0.0,1.35,2026-12-12T15:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7630743,Tranmere Rovers FC vs. York City FC: Tranmere Rovers FC O/U 5.5,el2-tra-yor-2026-12-12-team-total-home-5pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-12T12:30:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7635176,VfL Bochum vs. 1. FC Heidenheim: VfL Bochum O/U 5.5,bl2-boc-hei-2026-12-13-team-total-home-5pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-13T12:30:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7637033,Avispa Fukuoka vs. FC Tōkyō: Avispa Fukuoka O/U 4.5,jap-avi-fct-2026-12-13-team-total-home-4pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-13T06:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7638945,AC Savoia 1908 vs. Catania FC: Catania FC O/U 5.5,serc-sav-cat-2026-12-13-team-total-away-5pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-13T16:30:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7638975,SSC Bari vs. SS Monopoli: SSC Bari O/U 4.5,serc-bar-ssm-2026-12-13-team-total-home-4pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-13T16:30:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7662540,Pendikspor vs. Muglaspor: Muglaspor O/U 4.5,tur2-pen-mug-2026-12-12-team-total-away-4pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-12T13:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7664565,Inter Club d'Escaldes vs. Aarhus GF: O/U 7.5,col-int-agf-2026-12-17-total-7pt5,0.49,0.505,0.995,0.0,1.3498,2026-12-17T20:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7664713,Atalanta BC vs. Mjällby AIF: Mjällby AIF O/U 4.5,col-ata-ma-2026-12-17-team-total-away-4pt5,0.485,0.51,0.995,0.0,1.2,2026-12-17T20:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7664884,AS Monaco FC vs. Lincoln Red Imps FC: Lincoln Red Imps FC O/U 3.5,col-asm-lin-2026-12-17-team-total-away-3pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-17T20:00:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7670938,Kyle Williams: Anytime Touchdown,nfl-min-ne-2026-12-11-anytime-td-kyle-williams,0.065,0.915,0.98,0.0,380.33,2026-12-11T01:15:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7677878,FK Csíkszereda Miercurea Ciuc vs. FCV Farul Constanţa: FK Csíkszereda Miercurea Ciuc O/U 5.5,rou1-fcm-ffc-2026-12-12-team-total-home-5pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-12T12:30:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7690045,Real Oviedo vs. Real Sociedad de Fútbol B: Real Oviedo O/U 4.5,es2-ovi-rso-2026-12-12-team-total-home-4pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-12T17:30:00Z,schaetzung
+2026-12-08T22:47:32.548792+01:00,7691951,Exact Score: Mumbai City FC 5 - 2 Inter Kashi FC?,isp-muc-kas-2026-12-21-exact-score-5-2,0.48,0.515,0.995,0.0,11.5382,2026-12-21T14:00:00Z,schaetzung
