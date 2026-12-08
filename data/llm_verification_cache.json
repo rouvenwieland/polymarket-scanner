@@ -45519,5 +45519,12 @@
     "checked_at": "2026-12-08T13:05:14.974771+00:00",
     "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Normandie?",
     "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7538678__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Unterschiedliche Gebietskörperschaften (Corse vs. gesamt Frankreich) und unterschiedliche Wettarten:",
+    "checked_at": "2026-12-08T17:04:49.720700+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Corse?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
   }
 }
