@@ -45526,5 +45526,12 @@
     "checked_at": "2026-12-08T17:04:49.720700+00:00",
     "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Corse?",
     "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7538698__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wettarten: 'most votes in first round' vs. 'win the next election' (kein Remis-Verh",
+    "checked_at": "2026-12-08T21:18:54.351776+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Île-de-France?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
   }
 }
