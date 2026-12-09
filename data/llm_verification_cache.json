@@ -45533,5 +45533,26 @@
     "checked_at": "2026-12-08T21:18:54.351776+00:00",
     "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Île-de-France?",
     "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7538680__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different regions (Corse vs. overall election), and 'most votes in first round' vs. 'win the next总统'",
+    "checked_at": "2026-12-09T01:02:06.064854+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Corse?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7538718__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Different regions (Occitanie vs. overall election), and 'most votes in first round' vs. 'win thenext",
+    "checked_at": "2026-12-09T01:02:06.064854+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Occitanie?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7538660__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different regions (Bourgogne-Franche-Comté vs. overall election), and 'most votes in first round' vs",
+    "checked_at": "2026-12-09T01:02:06.064854+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Bourgogne-Franche-Comté?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
   }
 }
