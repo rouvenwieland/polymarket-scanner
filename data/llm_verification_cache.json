@@ -45561,5 +45561,33 @@
     "checked_at": "2026-12-09T09:10:09.987511+00:00",
     "frage_a": "Will Andrew Colom be the Democratic nominee for Mississippi Governor?",
     "frage_b": "Which party will win the 2027 Mississippi governor election? - Democratic"
+  },
+  "polymarket:7538687__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Different regions: Grand Est vs. overall election",
+    "checked_at": "2026-12-09T17:10:43.147906+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Grand Est?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7538707__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Different regions: Normandie vs. overall election",
+    "checked_at": "2026-12-09T17:10:43.147906+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Normandie?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7538661__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Different regions: Bourgogne-Franche-Comté vs. overall election",
+    "checked_at": "2026-12-09T17:10:43.147906+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Bourgogne-Franche-Comté?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7538713__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Different regions: Nouvelle-Aquitaine vs. overall election",
+    "checked_at": "2026-12-09T17:10:43.147906+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Nouvelle-Aquitaine?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
   }
 }
