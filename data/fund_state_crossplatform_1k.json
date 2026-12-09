@@ -1,51 +1,11 @@
 {
-  "cash": 891.0686196931298,
+  "cash": 901.8512283887819,
   "neuberechnung": {
     "bein_deckel_usd": 10.0,
     "skript": "scripts/neuberechnung.py",
     "strategie": "v2-2026-10-27"
   },
   "positions": [
-    {
-      "pair_id": "polymarket:1194657__predictit:9054:36204",
-      "frage": "[polymarket] Will Аndrey Gyurov win the next Bulgarian presidential election?  <->  [predictit] Who will win the 2026 Bulgarian presidential election? - Andrey Gyurov",
-      "shares": 10.869565217391305,
-      "end_date": "2026-11-02T04:59:00Z",
-      "eingestiegen": "2026-11-01T21:34:00.526111+01:00",
-      "preisbasis": "ausfuehrbar",
-      "strategie": "v2-2026-10-27",
-      "zuordnung": "same",
-      "einstand_gesamt": 10.034238695652174,
-      "garantierter_endwert": 10.782608695652174,
-      "sport": false,
-      "leg_a": {
-        "platform": "polymarket",
-        "market_id": "1194657",
-        "side": "yes",
-        "ausgang": "Ja",
-        "end_date": "2026-11-02T04:59:00Z",
-        "einstandskurs": 0.0029999999999999996,
-        "letzter_kurs": 0.0,
-        "fee_gezahlt": 0.00163,
-        "geldkurs": 0.0,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00"
-      },
-      "leg_b": {
-        "platform": "predictit",
-        "market_id": "9054:36204",
-        "side": "no",
-        "ausgang": "Nein",
-        "end_date": null,
-        "einstandskurs": 0.9199999999999999,
-        "letzter_kurs": 0.03,
-        "fee_gezahlt": 0.0,
-        "geldkurs": 0.03,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00",
-        "status_api": "Open"
-      },
-      "alarm_quittiert_bis": "2026-11-20T00:00:00+00:00",
-      "alarm_notiz": "Polymarket am 2.11. aufgeloest (Gyurov nicht gewaehlt, Ja=0). PredictIt-Markt 9054 noch offen/illiquide, Nein-Bein zahlt bei Aufloesung 1,00. Aufloesung verzoegert, keine Fehlpaarung."
-    },
     {
       "pair_id": "polymarket:2332983__predictit:8850:35122",
       "frage": "[polymarket] Will Marco Rubio be the next to leave the Trump Cabinet before 2027?  <->  [predictit] Who will be the next Cabinet member to leave office? - Marco Rubio",
@@ -68,7 +28,7 @@
         "letzter_kurs": 0.0,
         "fee_gezahlt": 0.05033,
         "geldkurs": 0.0,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00"
+        "geprueft": "2026-12-09T15:37:32.392755+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -80,7 +40,7 @@
         "letzter_kurs": 0.89,
         "fee_gezahlt": 0.0,
         "geldkurs": 0.89,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00",
+        "geprueft": "2026-12-09T15:37:32.392755+01:00",
         "status_api": "Open"
       }
     },
@@ -106,7 +66,7 @@
         "letzter_kurs": 0.042,
         "fee_gezahlt": 0.0807,
         "geldkurs": 0.042,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00"
+        "geprueft": "2026-12-09T15:37:32.392755+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -118,7 +78,7 @@
         "letzter_kurs": 0.96,
         "fee_gezahlt": 0.0,
         "geldkurs": 0.96,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00",
+        "geprueft": "2026-12-09T15:37:32.392755+01:00",
         "status_api": "Open"
       }
     },
@@ -144,7 +104,7 @@
         "letzter_kurs": 0.002,
         "fee_gezahlt": 0.00271,
         "geldkurs": 0.002,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00"
+        "geprueft": "2026-12-09T15:37:32.392755+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -157,7 +117,7 @@
         "fee_gezahlt": 0.0,
         "status_api": "Open",
         "geldkurs": 0.98,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00"
+        "geprueft": "2026-12-09T15:37:32.392755+01:00"
       }
     },
     {
@@ -182,7 +142,7 @@
         "letzter_kurs": 0.06,
         "fee_gezahlt": 0.07525,
         "geldkurs": 0.06,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00"
+        "geprueft": "2026-12-09T15:37:32.392755+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -195,7 +155,7 @@
         "fee_gezahlt": 0.0,
         "status_api": "Closed",
         "geldkurs": 0.8,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00",
+        "geprueft": "2026-12-09T15:37:32.392755+01:00",
         "letzter_handelskurs": 0.16
       }
     },
@@ -221,7 +181,7 @@
         "letzter_kurs": 0.004,
         "fee_gezahlt": 0.0383,
         "geldkurs": 0.004,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00"
+        "geprueft": "2026-12-09T15:37:32.392755+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -234,7 +194,7 @@
         "fee_gezahlt": 0.0,
         "status_api": "Closed",
         "geldkurs": 0.99,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00",
+        "geprueft": "2026-12-09T15:37:32.392755+01:00",
         "letzter_handelskurs": 0.01
       }
     },
@@ -260,7 +220,7 @@
         "letzter_kurs": 0.01200000000000001,
         "fee_gezahlt": 0.04381,
         "geldkurs": 0.01200000000000001,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00"
+        "geprueft": "2026-12-09T15:37:32.392755+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -273,7 +233,7 @@
         "fee_gezahlt": 0.0,
         "status_api": "Closed",
         "geldkurs": 0.99,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00",
+        "geprueft": "2026-12-09T15:37:32.392755+01:00",
         "letzter_handelskurs": 0.99
       }
     },
@@ -299,7 +259,7 @@
         "letzter_kurs": 0.004,
         "fee_gezahlt": 0.0055,
         "geldkurs": 0.004,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00"
+        "geprueft": "2026-12-09T15:37:32.392755+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -312,7 +272,7 @@
         "fee_gezahlt": 0.0,
         "status_api": "Open",
         "geldkurs": 0.86,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00"
+        "geprueft": "2026-12-09T15:37:32.392755+01:00"
       }
     },
     {
@@ -337,7 +297,7 @@
         "letzter_kurs": 0.004,
         "fee_gezahlt": 0.00208,
         "geldkurs": 0.004,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00"
+        "geprueft": "2026-12-09T15:37:32.392755+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -350,7 +310,7 @@
         "fee_gezahlt": 0.0,
         "status_api": "Open",
         "geldkurs": 0.95,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00"
+        "geprueft": "2026-12-09T15:37:32.392755+01:00"
       }
     },
     {
@@ -372,10 +332,10 @@
         "ausgang": "Ja",
         "end_date": "2026-12-31T17:00:00Z",
         "einstandskurs": 0.050100900000000004,
-        "letzter_kurs": 0.415,
+        "letzter_kurs": 0.49,
         "fee_gezahlt": 0.02645,
-        "geldkurs": 0.415,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00"
+        "geldkurs": 0.49,
+        "geprueft": "2026-12-09T15:37:32.392755+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -388,7 +348,7 @@
         "fee_gezahlt": 0.0,
         "status_api": "Open",
         "geldkurs": 0.61,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00"
+        "geprueft": "2026-12-09T15:37:32.392755+01:00"
       }
     },
     {
@@ -410,10 +370,10 @@
         "ausgang": "Ja",
         "end_date": "2027-04-19T03:59:00Z",
         "einstandskurs": 0.222,
-        "letzter_kurs": 0.376,
+        "letzter_kurs": 0.378,
         "fee_gezahlt": 0.12337,
-        "geldkurs": 0.376,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00"
+        "geldkurs": 0.378,
+        "geprueft": "2026-12-09T15:37:32.392755+01:00"
       },
       "leg_b": {
         "platform": "predictit",
@@ -426,7 +386,7 @@
         "fee_gezahlt": 0.0,
         "status_api": "Open",
         "geldkurs": 0.61,
-        "geprueft": "2026-12-09T14:10:15.084280+01:00"
+        "geprueft": "2026-12-09T15:37:32.392755+01:00"
       }
     }
   ],
