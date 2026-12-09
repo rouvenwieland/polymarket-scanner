@@ -45554,5 +45554,12 @@
     "checked_at": "2026-12-09T01:02:06.064854+00:00",
     "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Bourgogne-Franche-Comté?",
     "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7122167__predictit:9099:36391": {
+    "same_event": false,
+    "reason": "UMGEKEHRTE POLARITÄT: 'Will Andrew Colom be the Democratic nominee?' vs. 'Which party wins?' - eine询",
+    "checked_at": "2026-12-09T09:10:09.987511+00:00",
+    "frage_a": "Will Andrew Colom be the Democratic nominee for Mississippi Governor?",
+    "frage_b": "Which party will win the 2027 Mississippi governor election? - Democratic"
   }
 }
