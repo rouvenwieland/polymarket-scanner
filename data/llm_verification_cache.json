@@ -45589,5 +45589,26 @@
     "checked_at": "2026-12-09T17:10:43.147906+00:00",
     "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Nouvelle-Aquitaine?",
     "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:692281__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: Jared Polis vs. Andy Beshear",
+    "checked_at": "2026-12-10T01:04:44.821373+00:00",
+    "frage_a": "Will Jared Polis announce a Presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692312__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: Josh Hawley vs. Andy Beshear",
+    "checked_at": "2026-12-10T01:04:44.821373+00:00",
+    "frage_a": "Will Josh Hawley announce a presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692283__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: Barack Obama vs. Andy Beshear",
+    "checked_at": "2026-12-10T01:04:44.821373+00:00",
+    "frage_a": "Will Barack Obama announce a Presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
   }
 }
