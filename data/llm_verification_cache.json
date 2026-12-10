@@ -45715,5 +45715,33 @@
     "checked_at": "2026-12-10T13:12:15.564906+00:00",
     "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Hauts-de-France?",
     "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "kalshi:KXWTIH-26DEC1013-T79.19__polymarket:7701878": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse (Meta vs. WTI-Oil), keine Gleichheit in Thema, Teilnehmer oder Ausgang",
+    "checked_at": "2026-12-10T17:01:20.242454+00:00",
+    "frage_a": "Will Meta (META) close above $670 on December 10?",
+    "frage_b": "Will the WTI Oil close price be above 79.19 USD/barrel on December 10, 2026 at 1:00 PM ET? - Above $79.19"
+  },
+  "kalshi:KXWTIH-26DEC1013-T79.19__polymarket:7722345": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse (Meta vs. WTI-Oil), Datum und Kurs unterschiedlich",
+    "checked_at": "2026-12-10T17:01:20.242454+00:00",
+    "frage_a": "Will Meta (META) close above $680 on December 11?",
+    "frage_b": "Will the WTI Oil close price be above 79.19 USD/barrel on December 10, 2026 at 1:00 PM ET? - Above $79.19"
+  },
+  "polymarket:692286__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten (Bernie Sanders vs. Andy Beshear)",
+    "checked_at": "2026-12-10T17:01:20.242454+00:00",
+    "frage_a": "Will Bernie Sanders announce a Presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:7538666__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Frage_a: spezifischer Kandidat und Runde (Bretagne, 1. Runde), Frage_b: allgemeine Frage ohne Region",
+    "checked_at": "2026-12-10T17:01:20.242454+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Bretagne?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
   }
 }
