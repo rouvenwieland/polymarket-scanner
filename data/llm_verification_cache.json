@@ -45743,5 +45743,12 @@
     "checked_at": "2026-12-10T17:01:20.242454+00:00",
     "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Bretagne?",
     "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7122163__predictit:9099:36391": {
+    "same_event": false,
+    "reason": "UMGEKEHRTE POLARITÄT: 'Will Ivana Williams be the Democratic nominee?' vs. 'Which party will win?' -",
+    "checked_at": "2026-12-11T01:01:42.050703+00:00",
+    "frage_a": "Will Ivana Williams be the Democratic nominee for Mississippi Governor?",
+    "frage_b": "Which party will win the 2027 Mississippi governor election? - Democratic"
   }
 }
