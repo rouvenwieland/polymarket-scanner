@@ -18796,3 +18796,21 @@ timestamp,market_id,frage,slug,yes_preis,no_preis,summe,volumen,liquiditaet,end_
 2026-12-11T16:47:13.218880+01:00,7703050,FCSB vs. Sepsi OSK: Sepsi OSK O/U 5.5,rou1-fcs-sep-2026-12-12-team-total-away-5pt5,0.485,0.51,0.995,0.0,1.2,2026-12-12T18:00:00Z,schaetzung
 2026-12-11T16:47:13.218880+01:00,7730138,Games Total: O/U 6.5,sc2-perciv-byun-2026-12-12-total-games-6pt5,0.485,0.5,0.985,0.0,1.3,2026-12-12T18:30:00Z,schaetzung
 2026-12-11T16:47:13.218880+01:00,7740488,Persita Tangerang vs. Bhayangkara Presisi Lampung FC: O/U 5.5,idn1-per-bpi-2026-12-14-total-5pt5,0.49,0.505,0.995,0.0,1.2,2026-12-14T08:30:00Z,schaetzung
+2026-12-11T19:47:27.271521+01:00,3459650,Lingfield FC vs. Corinthian FC: Team to Take First Corner,efa-lin-cor-2026-08-12-first-corner,0.5,0.495,0.995,0.0,0.5,2026-08-12T19:00:00Z,schaetzung
+2026-12-11T19:47:27.271521+01:00,3459719,Aylesbury United FC vs. Flackwell Heath FC: O/U 10.5 Total Corners,efa-ayu-fla-2026-08-12-corners-total-10pt5,0.5,0.495,0.995,0.0,0.0,2026-08-12T18:45:00Z,schaetzung
+2026-12-11T19:47:27.271521+01:00,4283845,Antigua GFC vs. CSD Municipal: 2nd Half O/U 4.5 Total Corners,gtm-ant-mun-2026-09-19-corners-second-half-total-4pt5,0.5,0.005,0.505,0.0,0.0,2026-10-09T01:00:00Z,schaetzung
+2026-12-11T19:47:27.271521+01:00,4582943,CSD Cobán Imperial vs. Aurora FC: 1st Half O/U 4.5 Total Corners,gtm-cob-aur-2026-09-27-corners-first-half-total-4pt5,0.5,0.005,0.505,0.0,0.0,2026-09-27T19:00:00Z,schaetzung
+2026-12-11T19:47:27.271521+01:00,4754374,CSD Mixco vs. CSD Municipal: CSD Municipal O/U 5.5 Corners,gtm-mix-mun-2026-10-03-corners-team-away-5pt5,0.5,0.495,0.995,0.0,0.0,2026-10-21T21:00:00Z,schaetzung
+2026-12-11T19:47:27.271521+01:00,4787382,Comunicaciones FC vs. CSD Suchitepéquez: 2nd Half O/U 4.5 Total Corners,gtm-com-suc-2026-10-04-corners-second-half-total-4pt5,0.005,0.5,0.505,0.0,0.0,2026-10-05T01:00:00Z,schaetzung
+2026-12-11T19:47:27.271521+01:00,4847535,Weymouth FC vs. South East Dons FC: Weymouth FC O/U 4.5 Corners,efa-wey-sed-2026-10-03-corners-team-home-4pt5,0.495,0.5,0.995,0.0,0.0,2026-10-03T14:00:00Z,schaetzung
+2026-12-11T19:47:27.271521+01:00,5940594,Asian Table Tennis Championships: Zeyad Aldmaisy vs Talgat Sagyndykov,wtt-aldmais-sagyndy-2026-10-20,0.495,0.5,0.995,0.0,0.0,2026-10-27T11:45:00Z,schaetzung
+2026-12-11T19:47:27.271521+01:00,7603287,Bnei Sakhnin FC vs. Maccabi Netanya FC: Bnei Sakhnin FC O/U 5.5,isr-bns-mne-2026-12-12-team-total-home-5pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-12T13:00:00Z,schaetzung
+2026-12-11T19:47:27.271521+01:00,7606376,Holstein Kiel vs. Hannover 96: Hannover 96 O/U 4.5,bl2-ksv-h96-2026-12-12-team-total-away-4pt5,0.475,0.52,0.995,0.0,4.7671,2026-12-12T12:00:00Z,schaetzung
+2026-12-11T19:47:27.271521+01:00,7612247,Calcio Foggia vs. Altamura Societa' Sportiva SRL: O/U 8.5,serc-caf-alt-2026-12-12-total-8pt5,0.49,0.505,0.995,0.0,1.35,2026-12-12T16:30:00Z,schaetzung
+2026-12-11T19:47:27.271521+01:00,7629370,Luton Town FC vs. Wigan Athletic FC: Luton Town FC O/U 5.5,el1-lut-wig-2026-12-12-team-total-home-5pt5,0.465,0.53,0.9950000000000001,0.0,4.3999,2026-12-12T15:00:00Z,schaetzung
+2026-12-11T19:47:27.271521+01:00,7637178,Fagiano Okayama vs. Kashiwa Reysol: Fagiano Okayama O/U 4.5,jap-fag-rey-2026-12-13-team-total-home-4pt5,0.475,0.52,0.995,0.0,4.7628,2026-12-13T05:00:00Z,schaetzung
+2026-12-11T19:47:27.271521+01:00,7664565,Inter Club d'Escaldes vs. Aarhus GF: O/U 7.5,col-int-agf-2026-12-17-total-7pt5,0.49,0.505,0.995,0.0,1.3498,2026-12-17T20:00:00Z,schaetzung
+2026-12-11T19:47:27.271521+01:00,7664713,Atalanta BC vs. Mjällby AIF: Mjällby AIF O/U 4.5,col-ata-ma-2026-12-17-team-total-away-4pt5,0.485,0.51,0.995,0.0,1.2,2026-12-17T20:00:00Z,schaetzung
+2026-12-11T19:47:27.271521+01:00,7664884,AS Monaco FC vs. Lincoln Red Imps FC: Lincoln Red Imps FC O/U 3.5,col-asm-lin-2026-12-17-team-total-away-3pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-17T20:00:00Z,schaetzung
+2026-12-11T19:47:27.271521+01:00,7703050,FCSB vs. Sepsi OSK: Sepsi OSK O/U 5.5,rou1-fcs-sep-2026-12-12-team-total-away-5pt5,0.485,0.51,0.995,0.0,1.2,2026-12-12T18:00:00Z,schaetzung
+2026-12-11T19:47:27.271521+01:00,7740488,Persita Tangerang vs. Bhayangkara Presisi Lampung FC: O/U 5.5,idn1-per-bpi-2026-12-14-total-5pt5,0.49,0.505,0.995,0.0,1.2,2026-12-14T08:30:00Z,schaetzung
