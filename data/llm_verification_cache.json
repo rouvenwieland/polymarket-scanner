@@ -45757,5 +45757,12 @@
     "checked_at": "2026-12-11T09:10:34.719126+00:00",
     "frage_a": "Will Meta (META) close above $660 on December 11?",
     "frage_b": "Will the WTI Oil close price be above 75.69 USD/barrel on December 11, 2026 at 5:00 AM ET? - Above $75.69"
+  },
+  "polymarket:7708963__predictit:8461:33311": {
+    "same_event": false,
+    "reason": "UMGEKEHRTE POLARITÄT: 'Impeached and removed' vs. 'When will impeach again' – die Fragen beziehen不同e",
+    "checked_at": "2026-12-11T13:11:57.855432+00:00",
+    "frage_a": "Trump impeached and removed by June 30, 2027?",
+    "frage_b": "When will the House impeach Trump again? - Not by 1/20/29"
   }
 }
