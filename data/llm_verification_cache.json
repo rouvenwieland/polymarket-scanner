@@ -45750,5 +45750,12 @@
     "checked_at": "2026-12-11T01:01:42.050703+00:00",
     "frage_a": "Will Ivana Williams be the Democratic nominee for Mississippi Governor?",
     "frage_b": "Which party will win the 2027 Mississippi governor election? - Democratic"
+  },
+  "kalshi:KXWTIH-26DEC1105-T75.69__polymarket:7722341": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse (Meta vs. WTI-Oil), verschiedene Unternehmen und Märkte",
+    "checked_at": "2026-12-11T09:10:34.719126+00:00",
+    "frage_a": "Will Meta (META) close above $660 on December 11?",
+    "frage_b": "Will the WTI Oil close price be above 75.69 USD/barrel on December 11, 2026 at 5:00 AM ET? - Above $75.69"
   }
 }
