@@ -45764,5 +45764,12 @@
     "checked_at": "2026-12-11T13:11:57.855432+00:00",
     "frage_a": "Trump impeached and removed by June 30, 2027?",
     "frage_b": "When will the House impeach Trump again? - Not by 1/20/29"
+  },
+  "polymarket:692294__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Personen: Oprah Winfrey vs. Andy Beshear",
+    "checked_at": "2026-12-11T17:06:26.013793+00:00",
+    "frage_a": "Will Oprah Winfrey announce a Presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
   }
 }
