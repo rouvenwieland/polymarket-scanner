@@ -18747,3 +18747,32 @@ timestamp,market_id,frage,slug,yes_preis,no_preis,summe,volumen,liquiditaet,end_
 2026-12-11T10:47:04.982826+01:00,7703050,FCSB vs. Sepsi OSK: Sepsi OSK O/U 5.5,rou1-fcs-sep-2026-12-12-team-total-away-5pt5,0.485,0.51,0.995,0.0,1.2,2026-12-12T18:00:00Z,schaetzung
 2026-12-11T10:47:04.982826+01:00,7730107,Games Total: O/U 5.5,sc2-classi-solar-2026-12-11-total-games-5pt5,0.49,0.5,0.99,0.0,0.0,2026-12-11T17:00:00Z,schaetzung
 2026-12-11T10:47:04.982826+01:00,7730138,Games Total: O/U 6.5,sc2-perciv-byun-2026-12-12-total-games-6pt5,0.485,0.5,0.985,0.0,1.3,2026-12-12T18:30:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,3459650,Lingfield FC vs. Corinthian FC: Team to Take First Corner,efa-lin-cor-2026-08-12-first-corner,0.5,0.495,0.995,0.0,0.5,2026-08-12T19:00:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,3459719,Aylesbury United FC vs. Flackwell Heath FC: O/U 10.5 Total Corners,efa-ayu-fla-2026-08-12-corners-total-10pt5,0.5,0.495,0.995,0.0,0.0,2026-08-12T18:45:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,4283845,Antigua GFC vs. CSD Municipal: 2nd Half O/U 4.5 Total Corners,gtm-ant-mun-2026-09-19-corners-second-half-total-4pt5,0.5,0.005,0.505,0.0,0.0,2026-10-09T01:00:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,4582943,CSD Cobán Imperial vs. Aurora FC: 1st Half O/U 4.5 Total Corners,gtm-cob-aur-2026-09-27-corners-first-half-total-4pt5,0.5,0.005,0.505,0.0,0.0,2026-09-27T19:00:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,4754374,CSD Mixco vs. CSD Municipal: CSD Municipal O/U 5.5 Corners,gtm-mix-mun-2026-10-03-corners-team-away-5pt5,0.5,0.495,0.995,0.0,0.0,2026-10-21T21:00:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,4787382,Comunicaciones FC vs. CSD Suchitepéquez: 2nd Half O/U 4.5 Total Corners,gtm-com-suc-2026-10-04-corners-second-half-total-4pt5,0.005,0.5,0.505,0.0,0.0,2026-10-05T01:00:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,4847535,Weymouth FC vs. South East Dons FC: Weymouth FC O/U 4.5 Corners,efa-wey-sed-2026-10-03-corners-team-home-4pt5,0.495,0.5,0.995,0.0,0.0,2026-10-03T14:00:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,5940594,Asian Table Tennis Championships: Zeyad Aldmaisy vs Talgat Sagyndykov,wtt-aldmais-sagyndy-2026-10-20,0.495,0.5,0.995,0.0,0.0,2026-10-27T11:45:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,6641693,Will the 2027 UEFA Conference League winner come from Scotland?,will-the-2027-uefa-conference-league-winner-come-from-scotland,0.465,0.53,0.9950000000000001,0.0,3.7179,2027-06-17T03:59:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,6641713,Will the 2027 UEFA Conference League winner come from Turkey?,will-the-2027-uefa-conference-league-winner-come-from-turkey,0.475,0.52,0.995,0.0,3.1178,2027-06-17T03:59:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,7612247,Calcio Foggia vs. Altamura Societa' Sportiva SRL: O/U 8.5,serc-caf-alt-2026-12-12-total-8pt5,0.49,0.505,0.995,0.0,1.35,2026-12-12T16:30:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,7629370,Luton Town FC vs. Wigan Athletic FC: Luton Town FC O/U 5.5,el1-lut-wig-2026-12-12-team-total-home-5pt5,0.465,0.53,0.9950000000000001,0.0,4.3997,2026-12-12T15:00:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,7629930,Casa Pia AC vs. CD Nacional: Casa Pia AC O/U 3.5,por-cas-nac-2026-12-13-team-total-home-3pt5,0.465,0.53,0.9950000000000001,0.0,4.3999,2026-12-13T15:30:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,7637532,Club Brugge vs. KVC Westerlo: KVC Westerlo O/U 3.5,bel1-bru-wes-2026-12-13-team-total-away-3pt5,0.465,0.53,0.9950000000000001,0.0,4.3997,2026-12-13T15:00:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,7664565,Inter Club d'Escaldes vs. Aarhus GF: O/U 7.5,col-int-agf-2026-12-17-total-7pt5,0.49,0.505,0.995,0.0,1.3498,2026-12-17T20:00:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,7664713,Atalanta BC vs. Mjällby AIF: Mjällby AIF O/U 4.5,col-ata-ma-2026-12-17-team-total-away-4pt5,0.485,0.51,0.995,0.0,1.2,2026-12-17T20:00:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,7664884,AS Monaco FC vs. Lincoln Red Imps FC: Lincoln Red Imps FC O/U 3.5,col-asm-lin-2026-12-17-team-total-away-3pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-17T20:00:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,7667946,Atalanta BC vs. Mjällby AIF: Neither team to score first?,col-ata-ma-2026-12-17-first-to-score-neither,0.465,0.53,0.9950000000000001,0.0,5.3997,2026-12-17T20:00:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,7677839,UTR: Jan Facek vs. Jakub Fedor,utr-facek-fedor-2026-12-09,0.495,0.5,0.995,0.0,0.0,2026-12-16T07:30:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,7686542,2H Spread: Patriots (-1.5),nfl-ne-kc-2026-12-22-2h-spread-away-1pt5,0.5,0.485,0.985,452.0,0.0,2026-12-22T01:15:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,7695016,Kilmarnock FC vs. Dundee FC: Dundee FC O/U 5.5,scop-kil-dfc-2026-12-12-team-total-away-5pt5,0.475,0.52,0.995,0.0,4.7673,2026-12-12T15:00:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,7703050,FCSB vs. Sepsi OSK: Sepsi OSK O/U 5.5,rou1-fcs-sep-2026-12-12-team-total-away-5pt5,0.485,0.51,0.995,0.0,1.2,2026-12-12T18:00:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,7711988,US Avellino 1912 vs. Empoli FC: Empoli FC O/U 4.5,itsb-ave-emp-2026-12-13-team-total-away-4pt5,0.465,0.53,0.9950000000000001,0.0,4.3999,2026-12-13T16:15:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,7730138,Games Total: O/U 6.5,sc2-perciv-byun-2026-12-12-total-games-6pt5,0.485,0.5,0.985,0.0,1.3,2026-12-12T18:30:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,7730347,Total Kills Over/Under 60.5 in Game 2?,dota2-konca-xtreme-2026-12-11-game2-kill-over-60pt5,0.39,0.5,0.89,0.0,0.0,2026-12-11T17:00:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,7740258,Total Kills Over/Under 50.5 in Game 2?,dota2-konca-xtreme-2026-12-11-game2-kill-over-50pt5,0.56,0.405,0.9650000000000001,14.12,35.64,2026-12-11T17:00:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,7740488,Persita Tangerang vs. Bhayangkara Presisi Lampung FC: O/U 5.5,idn1-per-bpi-2026-12-14-total-5pt5,0.49,0.505,0.995,0.0,1.2,2026-12-14T08:30:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,7742452,Lamphun Warriors FC vs. Prachuap FC: Lamphun Warriors FC O/U 3.5,tha1-lam-pra-2026-12-12-team-total-home-3pt5,0.485,0.51,0.995,0.0,1.2,2026-12-12T11:00:00Z,schaetzung
+2026-12-11T14:12:34.826926+01:00,7743054,"Bitcoin above 46,000 on December 11, 10AM ET?",bitcoin-above-46000-on-december-11-2026-10am-et,0.46,0.13,0.5900000000000001,0.0,1.76,2026-12-11T15:00:00Z,schaetzung
