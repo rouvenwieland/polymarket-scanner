@@ -45806,5 +45806,26 @@
     "checked_at": "2026-12-12T12:59:24.637891+00:00",
     "frage_a": "Will Tom Brady announce a presidential run before 2027?",
     "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692291__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: Chelsea Clinton vs. Andy Beshear",
+    "checked_at": "2026-12-12T16:51:24.054272+00:00",
+    "frage_a": "Will Chelsea Clinton announce a Presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692310__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: Byron Donalds vs. Andy Beshear",
+    "checked_at": "2026-12-12T16:51:24.054272+00:00",
+    "frage_a": "Will Byron Donalds announce a presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692279__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: Roy Cooper vs. Andy Beshear",
+    "checked_at": "2026-12-12T16:51:24.054272+00:00",
+    "frage_a": "Will Roy Cooper announce a Presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
   }
 }
