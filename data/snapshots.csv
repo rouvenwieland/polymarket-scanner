@@ -18904,3 +18904,30 @@ timestamp,market_id,frage,slug,yes_preis,no_preis,summe,volumen,liquiditaet,end_
 2026-12-12T07:47:11.519637+01:00,7743610,ZED FC vs. Montakhab Suez Petrojet: Montakhab Suez Petrojet O/U 4.5,egy1-zef-pet-2026-12-14-team-total-away-4pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-14T18:00:00Z,schaetzung
 2026-12-12T07:47:11.519637+01:00,7745493,Wolverhampton Wanderers FC vs. Millwall FC: Millwall FC O/U 4.5,elc-wol-mil-2026-12-12-team-total-away-4pt5,0.485,0.51,0.995,0.0,1.2,2026-12-12T15:00:00Z,schaetzung
 2026-12-12T07:47:11.519637+01:00,7746349,FC Utrecht vs. Fortuna Sittard: Fortuna Sittard O/U 4.5,ere-utr-sit-2026-12-12-team-total-away-4pt5,0.485,0.51,0.995,0.0,1.2,2026-12-12T15:30:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,3459650,Lingfield FC vs. Corinthian FC: Team to Take First Corner,efa-lin-cor-2026-08-12-first-corner,0.5,0.495,0.995,0.0,0.5,2026-08-12T19:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,3459719,Aylesbury United FC vs. Flackwell Heath FC: O/U 10.5 Total Corners,efa-ayu-fla-2026-08-12-corners-total-10pt5,0.5,0.495,0.995,0.0,0.0,2026-08-12T18:45:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,4283845,Antigua GFC vs. CSD Municipal: 2nd Half O/U 4.5 Total Corners,gtm-ant-mun-2026-09-19-corners-second-half-total-4pt5,0.5,0.005,0.505,0.0,0.0,2026-10-09T01:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,4582943,CSD Cobán Imperial vs. Aurora FC: 1st Half O/U 4.5 Total Corners,gtm-cob-aur-2026-09-27-corners-first-half-total-4pt5,0.5,0.005,0.505,0.0,0.0,2026-09-27T19:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,4754374,CSD Mixco vs. CSD Municipal: CSD Municipal O/U 5.5 Corners,gtm-mix-mun-2026-10-03-corners-team-away-5pt5,0.5,0.495,0.995,0.0,0.0,2026-10-21T21:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,4787382,Comunicaciones FC vs. CSD Suchitepéquez: 2nd Half O/U 4.5 Total Corners,gtm-com-suc-2026-10-04-corners-second-half-total-4pt5,0.005,0.5,0.505,0.0,0.0,2026-10-05T01:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,4847535,Weymouth FC vs. South East Dons FC: Weymouth FC O/U 4.5 Corners,efa-wey-sed-2026-10-03-corners-team-home-4pt5,0.495,0.5,0.995,0.0,0.0,2026-10-03T14:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,5940594,Asian Table Tennis Championships: Zeyad Aldmaisy vs Talgat Sagyndykov,wtt-aldmais-sagyndy-2026-10-20,0.495,0.5,0.995,0.0,0.0,2026-10-27T11:45:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,6641633,Will the 2027 UEFA Conference League winner come from Denmark?,will-the-2027-uefa-conference-league-winner-come-from-denmark,0.49,0.505,0.995,0.0,1.6,2027-06-17T03:59:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,7607791,1. FSV Mainz 05 vs. SC Freiburg: SC Freiburg O/U 4.5,bun-mai-fre-2026-12-13-team-total-away-4pt5,0.475,0.52,0.995,0.0,6.5199,2026-12-13T14:30:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,7637228,Sanfrecce Hiroshima vs. Kashima Antlers: Kashima Antlers O/U 3.5,jap-san-kas-2026-12-13-team-total-away-3pt5,0.475,0.52,0.995,0.0,5.2222,2026-12-13T05:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,7664565,Inter Club d'Escaldes vs. Aarhus GF: O/U 7.5,col-int-agf-2026-12-17-total-7pt5,0.49,0.505,0.995,0.0,1.3498,2026-12-17T20:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,7664713,Atalanta BC vs. Mjällby AIF: Mjällby AIF O/U 4.5,col-ata-ma-2026-12-17-team-total-away-4pt5,0.485,0.51,0.995,0.0,1.2,2026-12-17T20:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,7664884,AS Monaco FC vs. Lincoln Red Imps FC: Lincoln Red Imps FC O/U 3.5,col-asm-lin-2026-12-17-team-total-away-3pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-17T20:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,7676718,Cliftonville FC vs. Coleraine FC: Coleraine FC O/U 4.5,nirl1-cli-col-2026-12-12-team-total-away-4pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-12T15:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,7690179,CD Leganés vs. AD Ceuta FC: O/U 7.5,es2-leg-ceu-2026-12-12-total-7pt5,0.49,0.505,0.995,0.0,1.35,2026-12-12T13:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,7697430,Shedeur Sanders: Passing Yards O/U 249.5,nfl-atl-cle-2026-12-13-pyd-shedeur-sanders-249pt5,0.1,0.5,0.6,0.0,68.8,2026-12-13T18:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,7700327,Rome Odunze: Receiving Yards O/U 69.5,nfl-chi-mia-2026-12-13-recyd-rome-odunze-69pt5,0.485,0.51,0.995,0.0,1.9598,2026-12-13T18:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,7700488,CA Rosario Central vs. CA River Plate: CA Rosario Central O/U 3.5,arg-ros-riv-2026-12-12-team-total-home-3pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-12T22:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,7702330,FK Železiarne Podbrezová vs. MŠK Žilina: FK Železiarne Podbrezová O/U 3.5,svk1-pod-zil-2026-12-12-team-total-home-3pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-12T17:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,7702902,FC Hradec Králové vs. FC Zbrojovka Brno: FC Zbrojovka Brno O/U 3.5,cze1-fhk-zbr-2026-12-12-team-total-away-3pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-12T17:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,7706096,SK Brann vs. Aalesunds FK: Aalesunds FK O/U 3.5,nor-bra-aal-2026-12-13-team-total-away-3pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-13T16:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,7716171,Neftchi Baku PFC vs. Imisli FK: Neftchi Baku PFC O/U 3.5,aze1-neb-imi-2026-12-14-team-total-home-3pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-14T15:15:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,7738111,Stefon Diggs: Receiving Yards O/U 89.5,nfl-hou-was-2026-12-13-recyd-stefon-diggs-89pt5,0.085,0.5,0.585,0.0,0.0,2026-12-13T18:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,7743610,ZED FC vs. Montakhab Suez Petrojet: Montakhab Suez Petrojet O/U 4.5,egy1-zef-pet-2026-12-14-team-total-away-4pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-14T18:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,7757218,Game 3: Any Player Penta Kill?,lol-vfb-ban3-2026-12-13-game3-any-player-penta-kill,0.5,0.495,0.995,0.0,0.0,2026-12-13T21:00:00Z,schaetzung
+2026-12-12T10:47:33.164229+01:00,7760744,Jalen Johnson: Rebounds O/U 11.5,nba-atl-por-2026-12-12-rebounds-jalen-johnson-11pt5,0.135,0.86,0.995,0.0,1493.1112,2026-12-13T03:00:00Z,schaetzung
