@@ -45799,5 +45799,12 @@
     "checked_at": "2026-12-12T05:02:54.398466+00:00",
     "frage_a": "Will Trump pardon Hunter Biden before 2028?",
     "frage_b": "Will Trump pardon Elon Musk before 2028?"
+  },
+  "polymarket:692323__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Personen (Tom Brady vs. Andy Beshear)",
+    "checked_at": "2026-12-12T12:59:24.637891+00:00",
+    "frage_a": "Will Tom Brady announce a presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
   }
 }
