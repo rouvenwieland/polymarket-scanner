@@ -19018,3 +19018,22 @@ timestamp,market_id,frage,slug,yes_preis,no_preis,summe,volumen,liquiditaet,end_
 2026-12-12T22:47:33.261190+01:00,7733167,Gio Reyna: 2+ goals,fl1-ang-str-2026-12-12-goals-gio-reyna-90084423-gte2,0.0025,0.996,0.9984999999999999,0.0,1047.4082,2026-12-12T19:45:00Z,schaetzung
 2026-12-12T22:47:33.261190+01:00,7743610,ZED FC vs. Montakhab Suez Petrojet: Montakhab Suez Petrojet O/U 4.5,egy1-zef-pet-2026-12-14-team-total-away-4pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-14T18:00:00Z,schaetzung
 2026-12-12T22:47:33.261190+01:00,7757218,Game 3: Any Player Penta Kill?,lol-vfb-ban3-2026-12-13-game3-any-player-penta-kill,0.5,0.495,0.995,0.0,0.0,2026-12-13T22:00:00Z,schaetzung
+2026-12-13T01:49:21.953202+01:00,3459650,Lingfield FC vs. Corinthian FC: Team to Take First Corner,efa-lin-cor-2026-08-12-first-corner,0.5,0.495,0.995,0.0,0.5,2026-08-12T19:00:00Z,schaetzung
+2026-12-13T01:49:21.953202+01:00,3459719,Aylesbury United FC vs. Flackwell Heath FC: O/U 10.5 Total Corners,efa-ayu-fla-2026-08-12-corners-total-10pt5,0.5,0.495,0.995,0.0,0.0,2026-08-12T18:45:00Z,schaetzung
+2026-12-13T01:49:21.953202+01:00,4283845,Antigua GFC vs. CSD Municipal: 2nd Half O/U 4.5 Total Corners,gtm-ant-mun-2026-09-19-corners-second-half-total-4pt5,0.5,0.005,0.505,0.0,0.0,2026-10-09T01:00:00Z,schaetzung
+2026-12-13T01:49:21.953202+01:00,4582943,CSD Cobán Imperial vs. Aurora FC: 1st Half O/U 4.5 Total Corners,gtm-cob-aur-2026-09-27-corners-first-half-total-4pt5,0.5,0.005,0.505,0.0,0.0,2026-09-27T19:00:00Z,schaetzung
+2026-12-13T01:49:21.953202+01:00,4754374,CSD Mixco vs. CSD Municipal: CSD Municipal O/U 5.5 Corners,gtm-mix-mun-2026-10-03-corners-team-away-5pt5,0.5,0.495,0.995,0.0,0.0,2026-10-21T21:00:00Z,schaetzung
+2026-12-13T01:49:21.953202+01:00,4787382,Comunicaciones FC vs. CSD Suchitepéquez: 2nd Half O/U 4.5 Total Corners,gtm-com-suc-2026-10-04-corners-second-half-total-4pt5,0.005,0.5,0.505,0.0,0.0,2026-10-05T01:00:00Z,schaetzung
+2026-12-13T01:49:21.953202+01:00,4847535,Weymouth FC vs. South East Dons FC: Weymouth FC O/U 4.5 Corners,efa-wey-sed-2026-10-03-corners-team-home-4pt5,0.495,0.5,0.995,0.0,0.0,2026-10-03T14:00:00Z,schaetzung
+2026-12-13T01:49:21.953202+01:00,5940594,Asian Table Tennis Championships: Zeyad Aldmaisy vs Talgat Sagyndykov,wtt-aldmais-sagyndy-2026-10-20,0.495,0.5,0.995,0.0,0.0,2026-10-27T11:45:00Z,schaetzung
+2026-12-13T01:49:21.953202+01:00,7571814,RNK Veres Rivne vs. FK Kharkiv: FK Kharkiv O/U 4.5,ukr1-ver-met-2026-12-13-team-total-away-4pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-13T11:00:00Z,schaetzung
+2026-12-13T01:49:21.953202+01:00,7636993,Nagoya Grampus vs. FC Mito Holly Hock: FC Mito Holly Hock O/U 3.5,jap-ngr-hol-2026-12-13-team-total-away-3pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-13T06:00:00Z,schaetzung
+2026-12-13T01:49:21.953202+01:00,7646996,Al Dhafra SSC vs. Al-Nasr Dubai CSC: Al-Nasr Dubai CSC O/U 5.5,uae1-ald-and-2026-12-13-team-total-away-5pt5,0.485,0.51,0.995,0.0,1.2,2026-12-13T15:30:00Z,schaetzung
+2026-12-13T01:49:21.953202+01:00,7664713,Atalanta BC vs. Mjällby AIF: Mjällby AIF O/U 4.5,col-ata-ma-2026-12-17-team-total-away-4pt5,0.485,0.51,0.995,0.0,1.2,2026-12-17T20:00:00Z,schaetzung
+2026-12-13T01:49:21.953202+01:00,7664884,AS Monaco FC vs. Lincoln Red Imps FC: Lincoln Red Imps FC O/U 3.5,col-asm-lin-2026-12-17-team-total-away-3pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-17T20:00:00Z,schaetzung
+2026-12-13T01:49:21.953202+01:00,7703870,Çaykur Rizespor vs. Rams Başakşehir FK: Çaykur Rizespor O/U 3.5,tur-riz-iba-2026-12-13-team-total-home-3pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-13T13:00:00Z,schaetzung
+2026-12-13T01:49:21.953202+01:00,7703878,Çaykur Rizespor vs. Rams Başakşehir FK: Rams Başakşehir FK O/U 5.5,tur-riz-iba-2026-12-13-team-total-away-5pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-13T13:00:00Z,schaetzung
+2026-12-13T01:49:21.953202+01:00,7716171,Neftchi Baku PFC vs. Imisli FK: Neftchi Baku PFC O/U 3.5,aze1-neb-imi-2026-12-14-team-total-home-3pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-14T15:15:00Z,schaetzung
+2026-12-13T01:49:21.953202+01:00,7743610,ZED FC vs. Montakhab Suez Petrojet: Montakhab Suez Petrojet O/U 4.5,egy1-zef-pet-2026-12-14-team-total-away-4pt5,0.485,0.51,0.995,0.0,1.3998,2026-12-14T18:00:00Z,schaetzung
+2026-12-13T01:49:21.953202+01:00,7757218,Game 3: Any Player Penta Kill?,lol-vfb-ban3-2026-12-13-game3-any-player-penta-kill,0.5,0.495,0.995,0.0,0.0,2026-12-13T22:00:00Z,schaetzung
+2026-12-13T01:49:21.953202+01:00,7768586,Fitriadi vs. Kamput: Match O/U 21.5,atp-fitriad-kamput-2026-12-13-match-total-21pt5,0.485,0.51,0.995,0.0,10.4642,2026-12-20T07:50:00Z,schaetzung
