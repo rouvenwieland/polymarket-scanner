@@ -45855,5 +45855,12 @@
     "checked_at": "2026-12-15T04:50:36.934946+00:00",
     "frage_a": "WTI Crude Oil (WTI) closes above $81 on December 15?",
     "frage_b": "Will the WTI Oil close price be above 74.89 USD/barrel on December 15, 2026 at 1:00 AM ET? - Above $74.89"
+  },
+  "kalshi:KXWTIH-26DEC1513-T73.89__polymarket:7833965": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse (Meta-Aktie vs. WTI-Oil), verschiedene Finanzinstrumente, unterschiedlie",
+    "checked_at": "2026-12-15T16:58:27.449197+00:00",
+    "frage_a": "Will Meta (META) close above $650 on December 16?",
+    "frage_b": "Will the WTI Oil close price be above 73.89 USD/barrel on December 15, 2026 at 1:00 PM ET? - Above $73.89"
   }
 }
