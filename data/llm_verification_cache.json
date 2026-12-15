@@ -45862,5 +45862,12 @@
     "checked_at": "2026-12-15T16:58:27.449197+00:00",
     "frage_a": "Will Meta (META) close above $650 on December 16?",
     "frage_b": "Will the WTI Oil close price be above 73.89 USD/barrel on December 15, 2026 at 1:00 PM ET? - Above $73.89"
+  },
+  "polymarket:7107380__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "UMGEKEHRTE POLARITÄT: 'runner-up' vs. 'will win' – unterschiedliche Polarität, nicht gleichwertig",
+    "checked_at": "2026-12-15T20:58:26.426563+00:00",
+    "frage_a": "David Lisnard French presidential odds runner-up on December 31?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
   }
 }
