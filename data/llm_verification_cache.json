@@ -45827,5 +45827,33 @@
     "checked_at": "2026-12-12T16:51:24.054272+00:00",
     "frage_a": "Will Roy Cooper announce a Presidential run before 2027?",
     "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "kalshi:KXWTIH-26DEC1501-T74.89__polymarket:7815919": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse: Meta-Aktie vs. WTI-Oil",
+    "checked_at": "2026-12-15T04:50:36.934946+00:00",
+    "frage_a": "Will Meta (META) close above $690 on December 15?",
+    "frage_b": "Will the WTI Oil close price be above 74.89 USD/barrel on December 15, 2026 at 1:00 AM ET? - Above $74.89"
+  },
+  "kalshi:KXWTIH-26DEC1501-T74.89__polymarket:7815960": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse: WTI $82 vs. WTI $74.89",
+    "checked_at": "2026-12-15T04:50:36.934946+00:00",
+    "frage_a": "WTI Crude Oil (WTI) closes above $82 on December 15?",
+    "frage_b": "Will the WTI Oil close price be above 74.89 USD/barrel on December 15, 2026 at 1:00 AM ET? - Above $74.89"
+  },
+  "kalshi:KXWTIH-26DEC1501-T74.89__polymarket:7815959": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse: WTI $83 vs. WTI $74.89",
+    "checked_at": "2026-12-15T04:50:36.934946+00:00",
+    "frage_a": "WTI Crude Oil (WTI) closes above $83 on December 15?",
+    "frage_b": "Will the WTI Oil close price be above 74.89 USD/barrel on December 15, 2026 at 1:00 AM ET? - Above $74.89"
+  },
+  "kalshi:KXWTIH-26DEC1501-T74.89__polymarket:7815961": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse: WTI $81 vs. WTI $74.89",
+    "checked_at": "2026-12-15T04:50:36.934946+00:00",
+    "frage_a": "WTI Crude Oil (WTI) closes above $81 on December 15?",
+    "frage_b": "Will the WTI Oil close price be above 74.89 USD/barrel on December 15, 2026 at 1:00 AM ET? - Above $74.89"
   }
 }
