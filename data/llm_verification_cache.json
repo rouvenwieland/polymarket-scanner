@@ -45897,5 +45897,47 @@
     "checked_at": "2026-12-16T08:58:53.475271+00:00",
     "frage_a": "Will Donald Trump announce a presidential run before 2027?",
     "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692303__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: Trump Jr. vs. Andy Beshear",
+    "checked_at": "2026-12-16T12:59:46.869658+00:00",
+    "frage_a": "Will Donald Trump Jr. announce a presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692321__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: Robert F. Kennedy Jr. vs. Andy Beshear",
+    "checked_at": "2026-12-16T12:59:46.869658+00:00",
+    "frage_a": "Will Robert F. Kennedy Jr. announce a presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692264__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: Stephen A. Smith vs. Andy Beshear",
+    "checked_at": "2026-12-16T12:59:46.869658+00:00",
+    "frage_a": "Will Stephen A. Smith announce a Presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692299__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: J.D. Vance vs. Andy Beshear",
+    "checked_at": "2026-12-16T12:59:46.869658+00:00",
+    "frage_a": "Will J.D. Vance announce a presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692306__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: Vivek Ramaswamy vs. Andy Beshear",
+    "checked_at": "2026-12-16T12:59:46.869658+00:00",
+    "frage_a": "Will Vivek Ramaswamy announce a presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:7107418__predictit:9163:36666": {
+    "same_event": true,
+    "reason": "Both ask about Javier Milei winning the Argentina presidential election; identical event and same ph",
+    "checked_at": "2026-12-16T12:59:46.869658+00:00",
+    "frage_a": "Javier Milei Argentina presidential odds leader on December 31?",
+    "frage_b": "Who will win the next Argentina presidential election? - Javier Milei"
   }
 }
