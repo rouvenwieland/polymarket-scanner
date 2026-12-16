@@ -45869,5 +45869,33 @@
     "checked_at": "2026-12-15T20:58:26.426563+00:00",
     "frage_a": "David Lisnard French presidential odds runner-up on December 31?",
     "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "kalshi:KXWTIH-26DEC1605-T74.09__polymarket:7833971": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse (Meta-Aktie vs. WTI-Oil), keine Verbindung",
+    "checked_at": "2026-12-16T08:58:53.475271+00:00",
+    "frage_a": "Will Meta (META) close above $690 on December 16?",
+    "frage_b": "Will the WTI Oil close price be above 74.09 USD/barrel on December 16, 2026 at 5:00 AM ET? - Above $74.09"
+  },
+  "polymarket:692266__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Personen (Gretchen Whitmer vs. Andy Beshear)",
+    "checked_at": "2026-12-16T08:58:53.475271+00:00",
+    "frage_a": "Will Gretchen Whitmer announce a Presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692284__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Personen (Hillary Clinton vs. Andy Beshear)",
+    "checked_at": "2026-12-16T08:58:53.475271+00:00",
+    "frage_a": "Will Hillary Clinton announce a Presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692298__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Personen (Donald Trump vs. Andy Beshear)",
+    "checked_at": "2026-12-16T08:58:53.475271+00:00",
+    "frage_a": "Will Donald Trump announce a presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
   }
 }
