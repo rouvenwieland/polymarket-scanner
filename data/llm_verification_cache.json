@@ -45939,5 +45939,19 @@
     "checked_at": "2026-12-16T12:59:46.869658+00:00",
     "frage_a": "Javier Milei Argentina presidential odds leader on December 31?",
     "frage_b": "Who will win the next Argentina presidential election? - Javier Milei"
+  },
+  "polymarket:692268__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten",
+    "checked_at": "2026-12-16T20:38:49.957296+00:00",
+    "frage_a": "Will Jon Ossoff announce a Presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:7538734__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wettart: erste Runde vs. gesamte Wahl",
+    "checked_at": "2026-12-16T20:38:49.957296+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Provence-Alpes-Côte d'Azur?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
   }
 }
