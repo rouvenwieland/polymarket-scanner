@@ -45967,5 +45967,12 @@
     "checked_at": "2026-12-17T04:43:46.087996+00:00",
     "frage_a": "Will Trump pardon Daniel Penny before 2028?",
     "frage_b": "Will Trump pardon Jensen Huang before 2028?"
+  },
+  "polymarket:7849900__predictit:8461:33293": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wettarten: 'Will Trump be impeached' (ja/nein) vs. 'When will impeach' (Zeitrahmen,",
+    "checked_at": "2026-12-17T08:41:42.858183+00:00",
+    "frage_a": "Will Trump be impeached by March 31, 2027?",
+    "frage_b": "When will the House impeach Trump again? - 1/1/27 - 6/30/27"
   }
 }
