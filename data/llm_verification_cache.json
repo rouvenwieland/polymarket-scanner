@@ -45953,5 +45953,19 @@
     "checked_at": "2026-12-16T20:38:49.957296+00:00",
     "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Provence-Alpes-Côte d'Azur?",
     "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7592396__predictit:9147:36603": {
+    "same_event": false,
+    "reason": "unterschiedliche Personen (Eric Adams vs. Jensen Huang)",
+    "checked_at": "2026-12-17T04:43:46.087996+00:00",
+    "frage_a": "Will Trump pardon Eric Adams before 2028?",
+    "frage_b": "Will Trump pardon Jensen Huang before 2028?"
+  },
+  "polymarket:7592407__predictit:9147:36603": {
+    "same_event": false,
+    "reason": "unterschiedliche Personen (Daniel Penny vs. Jensen Huang)",
+    "checked_at": "2026-12-17T04:43:46.087996+00:00",
+    "frage_a": "Will Trump pardon Daniel Penny before 2028?",
+    "frage_b": "Will Trump pardon Jensen Huang before 2028?"
   }
 }
