@@ -45974,5 +45974,12 @@
     "checked_at": "2026-12-17T08:41:42.858183+00:00",
     "frage_a": "Will Trump be impeached by March 31, 2027?",
     "frage_b": "When will the House impeach Trump again? - 1/1/27 - 6/30/27"
+  },
+  "polymarket:568116__predictit:8461:33294": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wettarten: 'Will Trump be impeached' vs. 'When will impeachment happen' (Zeitrahmen",
+    "checked_at": "2026-12-17T20:42:36.869231+00:00",
+    "frage_a": "Will Trump be impeached by December 31, 2026?",
+    "frage_b": "When will the House impeach Trump again? - 1/1/28 - 6/30/28"
   }
 }
