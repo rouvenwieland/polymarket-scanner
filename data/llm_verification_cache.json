@@ -46093,5 +46093,26 @@
     "checked_at": "2026-12-18T08:53:53.718407+00:00",
     "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Haute-Loire?",
     "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7888321__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise: Charente-Maritime vs. gesamt-Wahl",
+    "checked_at": "2026-12-18T13:01:09.957221+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Charente-Maritime?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7888706__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise: Loire-Atlantique vs. gesamt-Wahl",
+    "checked_at": "2026-12-18T13:01:09.957221+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Loire-Atlantique?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7889188__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise: Haut-Rhin vs. gesamt-Wahl",
+    "checked_at": "2026-12-18T13:01:09.957221+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Haut-Rhin?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
   }
 }

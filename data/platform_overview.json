@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-18T09:17:27.167528+01:00",
+  "timestamp": "2026-12-18T13:17:37.121428+01:00",
   "platforms": {
     "polymarket": {
-      "open_markets": 103444
+      "open_markets": 103274
     },
     "kalshi": {
-      "open_markets": 5
+      "open_markets": 1116
     },
     "predictit": {
       "open_markets": 379
     },
     "sxbet": {
-      "open_markets": 230
+      "open_markets": 229
     }
   },
-  "total_open_markets": 104058
+  "total_open_markets": 104998
 }
