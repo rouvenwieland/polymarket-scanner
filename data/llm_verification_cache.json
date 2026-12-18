@@ -46023,5 +46023,47 @@
     "checked_at": "2026-12-18T00:41:39.197124+00:00",
     "frage_a": "Will Priscilla Williams-Till be the Democratic nominee for Mississippi Governor?",
     "frage_b": "Which party will win the 2027 Mississippi governor election? - Democratic"
+  },
+  "polymarket:7590594__predictit:9114:36442": {
+    "same_event": true,
+    "reason": "Identical event: Alexi Giannoulias winning first round votes in 2027 Chicago mayoral election",
+    "checked_at": "2026-12-18T04:50:37.591838+00:00",
+    "frage_a": "Will Alexi Giannoulias win the most votes in the first round of the 2027 Chicago mayoral election?",
+    "frage_b": "2027 Chicago mayoral election first round winner? - Alexi Giannoulias"
+  },
+  "polymarket:7888170__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different geographic scope: Alpes-de-Haute-Provence vs. nationwide",
+    "checked_at": "2026-12-18T04:50:37.591838+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Alpes-de-Haute-Provence?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7889465__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different geographic scope: Mayotte vs. nationwide",
+    "checked_at": "2026-12-18T04:50:37.591838+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Mayotte?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7888297__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different geographic scope: Cantal vs. nationwide",
+    "checked_at": "2026-12-18T04:50:37.591838+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Cantal?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7888458__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different geographic scope: Drôme vs. nationwide",
+    "checked_at": "2026-12-18T04:50:37.591838+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Drôme?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:2038079__predictit:8899:35419": {
+    "same_event": true,
+    "reason": "Beide Fragen prüfen denselben Ausgang: Rebeca Grynspan wird die nächste UN-Sprecherin. Polarisierung",
+    "checked_at": "2026-12-18T04:50:37.591838+00:00",
+    "frage_a": "Will Rebeca Grynspan be the next Secretary-General of the United Nations?",
+    "frage_b": "Who will be selected the next Secretary-General of the United Nations? - Rebeca Grynspan"
   }
 }
