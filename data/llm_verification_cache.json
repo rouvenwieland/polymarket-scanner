@@ -45981,5 +45981,47 @@
     "checked_at": "2026-12-17T20:42:36.869231+00:00",
     "frage_a": "Will Trump be impeached by December 31, 2026?",
     "frage_b": "When will the House impeach Trump again? - 1/1/28 - 6/30/28"
+  },
+  "polymarket:7888265__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different constituencies (Bouches-du-Rhône vs. national)",
+    "checked_at": "2026-12-18T00:41:39.197124+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Bouches-du-Rhône?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7889262__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different constituencies (Deux-Sèvres vs. national)",
+    "checked_at": "2026-12-18T00:41:39.197124+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Deux-Sèvres?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7889220__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different constituencies (Savoie vs. national)",
+    "checked_at": "2026-12-18T00:41:39.197124+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Savoie?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7889349__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Different constituencies (Vienne vs. national)",
+    "checked_at": "2026-12-18T00:41:39.197124+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Vienne?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7889479__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Different constituencies (Saint-Martin and Saint-Barthélemy vs. national)",
+    "checked_at": "2026-12-18T00:41:39.197124+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Saint-Martin and Saint-Barthélemy?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7122171__predictit:9099:36391": {
+    "same_event": false,
+    "reason": "UMGEKEHRTE POLARITÄT: 'Will Priscilla Williams-Till be the Democratic nominee?' vs. 'Which party won",
+    "checked_at": "2026-12-18T00:41:39.197124+00:00",
+    "frage_a": "Will Priscilla Williams-Till be the Democratic nominee for Mississippi Governor?",
+    "frage_b": "Which party will win the 2027 Mississippi governor election? - Democratic"
   }
 }
