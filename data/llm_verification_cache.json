@@ -46114,5 +46114,33 @@
     "checked_at": "2026-12-18T13:01:09.957221+00:00",
     "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Haut-Rhin?",
     "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:666661__predictit:8850:35123": {
+    "same_event": false,
+    "reason": "Unterschiedliche Polarisierung: 'leave before 2027' vs. 'next Cabinet member to leave' – nicht exakt",
+    "checked_at": "2026-12-18T16:59:36.811075+00:00",
+    "frage_a": "Will Scott Bessent leave the Trump administration before 2027?",
+    "frage_b": "Who will be the next Cabinet member to leave office? - Scott Bessent"
+  },
+  "polymarket:7889138__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Gebiete: Oise vs. gesamte Wahl",
+    "checked_at": "2026-12-18T16:59:36.811075+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Oise?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7888354__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Gebiete: Corrèze vs. gesamte Wahl",
+    "checked_at": "2026-12-18T16:59:36.811075+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Corrèze?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7888684__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Gebiete: Loir-et-Cher vs. gesamte Wahl",
+    "checked_at": "2026-12-18T16:59:36.811075+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Loir-et-Cher?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
   }
 }
