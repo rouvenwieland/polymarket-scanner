@@ -46142,5 +46142,40 @@
     "checked_at": "2026-12-18T16:59:36.811075+00:00",
     "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Loir-et-Cher?",
     "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7889232__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Paris vs. gesamtwahl) und unterschiedliche Fokus (erster Runde vs. Ges氨",
+    "checked_at": "2026-12-18T20:54:27.186941+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Paris?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7538693__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Hauts-de-France vs. gesamtwahl) und unterschiedliche Fokus (erster Rund",
+    "checked_at": "2026-12-18T20:54:27.186941+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Hauts-de-France?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7889112__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Morbihan vs. gesamtwahl) und unterschiedliche Fokus (erster Runde vs. G",
+    "checked_at": "2026-12-18T20:54:27.186941+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Morbihan?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7889227__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Haute-Savoie vs. gesamtwahl) und unterschiedliche Fokus (erster Runde",
+    "checked_at": "2026-12-18T20:54:27.186941+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Haute-Savoie?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7592421__predictit:9147:36603": {
+    "same_event": true,
+    "reason": "Identische Frage",
+    "checked_at": "2026-12-18T20:54:27.186941+00:00",
+    "frage_a": "Will Trump pardon Jensen Huang before 2028?",
+    "frage_b": "Will Trump pardon Jensen Huang before 2028?"
   }
 }
