@@ -46065,5 +46065,33 @@
     "checked_at": "2026-12-18T04:50:37.591838+00:00",
     "frage_a": "Will Rebeca Grynspan be the next Secretary-General of the United Nations?",
     "frage_b": "Who will be selected the next Secretary-General of the United Nations? - Rebeca Grynspan"
+  },
+  "polymarket:7888206__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Ardennes) und unterschiedliche Fokus (erster Runde vs. gesamte Wahl)",
+    "checked_at": "2026-12-18T08:53:53.718407+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Ardennes?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7889145__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Orne) und unterschiedliche Fokus (erster Runde vs. gesamte Wahl)",
+    "checked_at": "2026-12-18T08:53:53.718407+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Orne?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7889026__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Haute-Marne) und unterschiedliche Fokus (erster Runde vs. gesamte Wahl)",
+    "checked_at": "2026-12-18T08:53:53.718407+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Haute-Marne?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7888697__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Haute-Loire) und unterschiedliche Fokus (erster Runde vs. gesamte Wahl)",
+    "checked_at": "2026-12-18T08:53:53.718407+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Haute-Loire?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
   }
 }
