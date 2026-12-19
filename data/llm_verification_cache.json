@@ -46317,5 +46317,47 @@
     "checked_at": "2026-12-19T16:45:52.124355+00:00",
     "frage_a": "Kicillof flips Milei for Argentina president by January 31?",
     "frage_b": "Who will win the next Argentina presidential election? - Javier Milei"
+  },
+  "polymarket:7889455__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Different geographic scope: La Réunion vs. entire election",
+    "checked_at": "2026-12-19T20:46:20.899182+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from La Réunion?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:5621936__predictit:9159:36640": {
+    "same_event": false,
+    "reason": "Different event scope: first round vs. next election (ambiguous) and missing region",
+    "checked_at": "2026-12-19T20:46:20.899182+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election?",
+    "frage_b": "Who will win the 1st round of the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7888159__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Different geographic scope: Aisne vs. entire election",
+    "checked_at": "2026-12-19T20:46:20.899182+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Aisne?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7888177__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different geographic scope: Hautes-Alpes vs. entire election",
+    "checked_at": "2026-12-19T20:46:20.899182+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Hautes-Alpes?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7888309__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different geographic scope: Charente vs. entire election",
+    "checked_at": "2026-12-19T20:46:20.899182+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Charente?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7888404__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wettarten: Frage A fragt nach einem spezifischen Wahlkreis (Côtes-d'Armor) und dem ",
+    "checked_at": "2026-12-19T20:46:20.899182+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Côtes-d'Armor?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
   }
 }
