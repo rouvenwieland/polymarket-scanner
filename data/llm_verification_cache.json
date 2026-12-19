@@ -46310,5 +46310,12 @@
     "checked_at": "2026-12-19T12:55:05.691428+00:00",
     "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Mayotte?",
     "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7107422__predictit:9163:36666": {
+    "same_event": false,
+    "reason": "UMGEKEHRTE POLARITÄT: 'Kicillof flips Milei' ist ein spezifischer Handlungsausgang (Milei gewinnt, K",
+    "checked_at": "2026-12-19T16:45:52.124355+00:00",
+    "frage_a": "Kicillof flips Milei for Argentina president by January 31?",
+    "frage_b": "Who will win the next Argentina presidential election? - Javier Milei"
   }
 }
