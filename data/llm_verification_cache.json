@@ -46198,5 +46198,82 @@
     "checked_at": "2026-12-19T00:52:36.734090+00:00",
     "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Haute-Garonne?",
     "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7889241__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Seine-Maritime)",
+    "checked_at": "2026-12-19T04:49:13.817765+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Seine-Maritime?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7889344__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Vendée)",
+    "checked_at": "2026-12-19T04:49:13.817765+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Vendée?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7889352__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Vienne)",
+    "checked_at": "2026-12-19T04:49:13.817765+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Vienne?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7888671__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Jura)",
+    "checked_at": "2026-12-19T04:49:13.817765+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Jura?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7888207__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Ardennes)",
+    "checked_at": "2026-12-19T04:49:13.817765+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Ardennes?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7888196__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Ardèche vs. gesamtwahl)",
+    "checked_at": "2026-12-19T04:49:13.817765+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Ardèche?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7889374__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Yonne vs. gesamtwahl)",
+    "checked_at": "2026-12-19T04:49:13.817765+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Yonne?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7889189__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Haut-Rhin vs. gesamtwahl)",
+    "checked_at": "2026-12-19T04:49:13.817765+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Haut-Rhin?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7888448__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Doubs vs. gesamtwahl)",
+    "checked_at": "2026-12-19T04:49:13.817765+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Doubs?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7889162__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Pyrénées-Atlantiques vs. gesamtwahl)",
+    "checked_at": "2026-12-19T04:49:13.817765+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Pyrénées-Atlantiques?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7888558__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Different electoral context: first round vs. overall election; different geographical scope (Haute-C",
+    "checked_at": "2026-12-19T04:49:13.817765+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Haute-Corse?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
   }
 }
