@@ -46275,5 +46275,33 @@
     "checked_at": "2026-12-19T04:49:13.817765+00:00",
     "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Haute-Corse?",
     "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7888285__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different constituencies (Calvados vs. overall election)",
+    "checked_at": "2026-12-19T08:50:24.261247+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Calvados?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7889226__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different constituencies (Haute-Savoie vs. overall election)",
+    "checked_at": "2026-12-19T08:50:24.261247+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Haute-Savoie?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7888216__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different constituencies (Ariège vs. overall election)",
+    "checked_at": "2026-12-19T08:50:24.261247+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Ariège?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:6762577__predictit:9094:36374": {
+    "same_event": false,
+    "reason": "Different events: full legislative win vs. only House win",
+    "checked_at": "2026-12-19T08:50:24.261247+00:00",
+    "frage_a": "Will the Democrats win the Presidency and Senate, and the Republicans the House in 2028?",
+    "frage_b": "Which party will win the US House in 2028? - Republican"
   }
 }
