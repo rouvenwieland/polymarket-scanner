@@ -46303,5 +46303,12 @@
     "checked_at": "2026-12-19T08:50:24.261247+00:00",
     "frage_a": "Will the Democrats win the Presidency and Senate, and the Republicans the House in 2028?",
     "frage_b": "Which party will win the US House in 2028? - Republican"
+  },
+  "polymarket:7889466__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse: Frage A beschränkt sich auf den ersten Rundstadium in Mayotte, Frage B问",
+    "checked_at": "2026-12-19T12:55:05.691428+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Mayotte?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
   }
 }
