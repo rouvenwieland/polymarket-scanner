@@ -46177,5 +46177,26 @@
     "checked_at": "2026-12-18T20:54:27.186941+00:00",
     "frage_a": "Will Trump pardon Jensen Huang before 2028?",
     "frage_b": "Will Trump pardon Jensen Huang before 2028?"
+  },
+  "polymarket:7889160__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Different regions: Pyrénées-Atlantiques vs. national",
+    "checked_at": "2026-12-19T00:52:36.734090+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Pyrénées-Atlantiques?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7889423__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Different regions: Guadeloupe vs. national",
+    "checked_at": "2026-12-19T00:52:36.734090+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Guadeloupe?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7888605__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different regions: Haute-Garonne vs. national",
+    "checked_at": "2026-12-19T00:52:36.734090+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Haute-Garonne?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
   }
 }
