@@ -46527,5 +46527,19 @@
     "checked_at": "2026-12-20T04:45:57.463829+00:00",
     "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Essonne?",
     "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7888286__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Different regions: Calvados vs. no region specified",
+    "checked_at": "2026-12-20T08:46:12.954983+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Calvados?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7889271__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Different regions: Somme vs. no region specified",
+    "checked_at": "2026-12-20T08:46:12.954983+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Somme?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
   }
 }
