@@ -46359,5 +46359,26 @@
     "checked_at": "2026-12-19T20:46:20.899182+00:00",
     "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Côtes-d'Armor?",
     "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7889063__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different candidates and different scope (first round vs. overall election)",
+    "checked_at": "2026-12-20T00:43:51.990225+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Mayenne?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7592415__predictit:9145:36593": {
+    "same_event": false,
+    "reason": "Different individuals pardoned",
+    "checked_at": "2026-12-20T00:43:51.990225+00:00",
+    "frage_a": "Will Trump pardon Do Kwon before 2028?",
+    "frage_b": "Will Trump pardon Elon Musk before 2028?"
+  },
+  "polymarket:7592420__predictit:9145:36593": {
+    "same_event": false,
+    "reason": "Different individuals pardoned",
+    "checked_at": "2026-12-20T00:43:51.990225+00:00",
+    "frage_a": "Will Trump pardon Andrew Tate before 2028?",
+    "frage_b": "Will Trump pardon Elon Musk before 2028?"
   }
 }
