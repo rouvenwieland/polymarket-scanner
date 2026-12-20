@@ -46576,5 +46576,40 @@
     "checked_at": "2026-12-20T12:47:43.736962+00:00",
     "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Loiret?",
     "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7889126__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Nièvre vs. gesamt)",
+    "checked_at": "2026-12-20T16:46:35.547318+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Nièvre?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7888593__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Gard vs. gesamt)",
+    "checked_at": "2026-12-20T16:46:35.547318+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Gard?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7890141__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Aveyron vs. gesamt)",
+    "checked_at": "2026-12-20T16:46:35.547318+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Aveyron?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7538675__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Centre-Val de Loire vs. gesamt)",
+    "checked_at": "2026-12-20T16:46:35.547318+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Centre-Val de Loire?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7888685__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Loir-et-Cher vs. gesamt)",
+    "checked_at": "2026-12-20T16:46:35.547318+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Loir-et-Cher?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
   }
 }
