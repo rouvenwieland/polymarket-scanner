@@ -46541,5 +46541,40 @@
     "checked_at": "2026-12-20T08:46:12.954983+00:00",
     "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Somme?",
     "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7888509__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Finistère vs. gesamtwahl)",
+    "checked_at": "2026-12-20T12:47:43.736962+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Finistère?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7889156__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Puy-de-Dôme vs. gesamtwahl)",
+    "checked_at": "2026-12-20T12:47:43.736962+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Puy-de-Dôme?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7888449__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Doubs vs. gesamtwahl)",
+    "checked_at": "2026-12-20T12:47:43.736962+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Doubs?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7889495__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Polynésie française vs. gesamtwahl)",
+    "checked_at": "2026-12-20T12:47:43.736962+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Polynésie française?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7888818__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wahlkreise (Loiret vs. gesamtwahl)",
+    "checked_at": "2026-12-20T12:47:43.736962+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Loiret?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
   }
 }
