@@ -46380,5 +46380,152 @@
     "checked_at": "2026-12-20T00:43:51.990225+00:00",
     "frage_a": "Will Trump pardon Andrew Tate before 2028?",
     "frage_b": "Will Trump pardon Elon Musk before 2028?"
+  },
+  "polymarket:692289__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: Hunter Biden vs. Andy Beshear",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will Hunter Biden announce a Presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692320__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: Tucker Carlson vs. Andy Beshear",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will Tucker Carlson announce a presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:665482__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: Elon Musk vs. Andy Beshear",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will Elon Musk announce Presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692267__predictit:9151:36617": {
+    "same_event": true,
+    "reason": "Identische Kandidaten und Formulierung",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will Andy Beshear announce a Presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692278__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: Zohran Mamdani vs. Andy Beshear",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will Zohran Mamdani announce a Presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692300__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will Marco Rubio announce a presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692297__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will Kim Kardashian announce a Presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692301__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will Tulsi Gabbard announce a presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692265__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will Kamala Harris announce a Presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692280__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will John Fetterman announce a Presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692263__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: Wes Moore vs. Andy Beshear",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will Wes Moore announce a Presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:692277__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: Gina Raimondo vs. Andy Beshear",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will Gina Raimondo announce a Presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:7888911__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Gebiete: Maine-et-Loire vs. gesamte Wahl",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Maine-et-Loire?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7889183__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Gebiete: Bas-Rhin vs. gesamte Wahl",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Bas-Rhin?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7889171__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Gebiete: Hautes-Pyrénées vs. gesamte Wahl",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Hautes-Pyrénées?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7888811__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different constituencies (Loiret vs. overall election)",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Loiret?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7888460__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Different constituencies (Drôme vs. overall election)",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Drôme?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7888664__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different constituencies (Isère vs. overall election)",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Isère?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7890142__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Different constituencies (Aveyron vs. overall election)",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Aveyron?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:910095__predictit:8899:35419": {
+    "same_event": true,
+    "reason": "Same event, same candidate, identical meaning",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will Rebeca Grynspan be the next Secretary General of the United Nations?",
+    "frage_b": "Who will be selected the next Secretary-General of the United Nations? - Rebeca Grynspan"
+  },
+  "polymarket:7889383__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Different election rounds and geographic scope (Essonne vs. national), and different focus (first-rd",
+    "checked_at": "2026-12-20T04:45:57.463829+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Essonne?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
   }
 }
