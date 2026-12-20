@@ -46611,5 +46611,19 @@
     "checked_at": "2026-12-20T16:46:35.547318+00:00",
     "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Loir-et-Cher?",
     "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7889343__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different constituencies: Vendée vs. no specific region",
+    "checked_at": "2026-12-20T20:41:22.433436+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Vendée?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7888251__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different constituencies: Aude vs. no specific region",
+    "checked_at": "2026-12-20T20:41:22.433436+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Aude?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
   }
 }
