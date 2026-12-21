@@ -46737,5 +46737,19 @@
     "checked_at": "2026-12-21T12:51:11.584490+00:00",
     "frage_a": "Will Phil Murphy announce a Presidential run before 2027?",
     "frage_b": "Will Andy Beshear announce a run for president before 2027?"
+  },
+  "polymarket:7889379__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different electoral districts (Territoire de Belfort vs. nationwide) and different focus (first-rank",
+    "checked_at": "2026-12-21T16:44:25.439622+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Territoire de Belfort?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7888356__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Different electoral districts (Corrèze vs. nationwide) and different focus (first-rank vs. overall)",
+    "checked_at": "2026-12-21T16:44:25.439622+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Corrèze?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
   }
 }
