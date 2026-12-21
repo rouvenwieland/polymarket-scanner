@@ -46751,5 +46751,12 @@
     "checked_at": "2026-12-21T16:44:25.439622+00:00",
     "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Corrèze?",
     "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7888253__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wettarten: Frage A fragt nach den Stimmen in einem bestimmten Wahlkreis (Aude) im 1",
+    "checked_at": "2026-12-21T20:45:52.631400+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Aude?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
   }
 }
