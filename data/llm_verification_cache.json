@@ -46667,5 +46667,33 @@
     "checked_at": "2026-12-21T00:43:46.661511+00:00",
     "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Allier?",
     "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:2038088__predictit:8899:35419": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: Tokayev vs. Grynspan; Grynspan ist nicht Kandidat, sondern möglicher K候",
+    "checked_at": "2026-12-21T04:41:14.397406+00:00",
+    "frage_a": "Will Kassym-Jomart Tokayev be the next Secretary-General of the United Nations?",
+    "frage_b": "Who will be selected the next Secretary-General of the United Nations? - Rebeca Grynspan"
+  },
+  "polymarket:7888653__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Gebiete: Indre vs. gesamte Wahl",
+    "checked_at": "2026-12-21T04:41:14.397406+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Indre?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7889433__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Gebiete: Guadeloupe vs. gesamte Wahl",
+    "checked_at": "2026-12-21T04:41:14.397406+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Guadeloupe?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7889247__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Gebiete: Seine-et-Marne vs. gesamte Wahl",
+    "checked_at": "2026-12-21T04:41:14.397406+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Seine-et-Marne?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
   }
 }
