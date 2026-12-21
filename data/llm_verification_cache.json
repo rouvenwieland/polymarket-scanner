@@ -46723,5 +46723,19 @@
     "checked_at": "2026-12-21T08:51:28.291551+00:00",
     "frage_a": "Will Marine Le Pen win the fifth-most votes in the first round of the 2027 French presidential election?",
     "frage_b": "Who will win the 1st round of the next French presidential election? - Marine Le Pen"
+  },
+  "kalshi:KXTEMPNYCHS-26DEC2108-T44.99__polymarket:7348610": {
+    "same_event": false,
+    "reason": "Different weather conditions (snow vs. temperature above 45°) - not exact opposites or equivalent",
+    "checked_at": "2026-12-21T12:51:11.584490+00:00",
+    "frage_a": "Will it snow in New York City on Christmas 2026?",
+    "frage_b": "Will the temp in New York City be above 44.99° on Dec 21, 2026 at 8am EST? - 45° or above"
+  },
+  "polymarket:692287__predictit:9151:36617": {
+    "same_event": false,
+    "reason": "Different candidates (Phil Murphy vs. Andy Beshear) - not the same event",
+    "checked_at": "2026-12-21T12:51:11.584490+00:00",
+    "frage_a": "Will Phil Murphy announce a Presidential run before 2027?",
+    "frage_b": "Will Andy Beshear announce a run for president before 2027?"
   }
 }
