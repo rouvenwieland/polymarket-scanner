@@ -46625,5 +46625,47 @@
     "checked_at": "2026-12-20T20:41:22.433436+00:00",
     "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Aude?",
     "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "kalshi:KXPALLADIUMH-26DEC2021-T943.99__polymarket:7899716": {
+    "same_event": false,
+    "reason": "Unterschiedliche Aktien/Mineralien und unterschiedliche Datumsangaben",
+    "checked_at": "2026-12-21T00:43:46.661511+00:00",
+    "frage_a": "Will Meta (META) close above $700 on December 21?",
+    "frage_b": "Will the palladium close price be above 943.99 USD/ounce on December 20, 2026 at 9:00 PM ET? - Above $943.99"
+  },
+  "polymarket:7889106__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Frage A spezifiziert Wahlkreis und Runde; Frage B ist allgemein und fragt nach dem Gewinner ohne Kör",
+    "checked_at": "2026-12-21T00:43:46.661511+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Meuse?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7888594__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Frage A spezifiziert Wahlkreis und Runde; Frage B ist allgemein und fragt nach dem Gewinner ohne Kör",
+    "checked_at": "2026-12-21T00:43:46.661511+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Gard?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7888658__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Frage A spezifiziert Wahlkreis und Runde; Frage B ist allgemein und fragt nach dem Gewinner ohne Kör",
+    "checked_at": "2026-12-21T00:43:46.661511+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Indre-et-Loire?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7888421__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Frage A spezifiziert Wahlkreis und Runde; Frage B ist allgemein und fragt nach dem Gewinner ohne Kör",
+    "checked_at": "2026-12-21T00:43:46.661511+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Creuse?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7888165__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wettarten: 'most votes in the first round' vs. 'win the next presidential election'",
+    "checked_at": "2026-12-21T00:43:46.661511+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Allier?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
   }
 }
