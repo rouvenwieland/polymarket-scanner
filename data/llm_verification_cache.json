@@ -46772,5 +46772,33 @@
     "checked_at": "2026-12-22T00:42:51.082591+00:00",
     "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Rhône?",
     "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "kalshi:KXSILVERH-26DEC2201-T41.549__polymarket:7962275": {
+    "same_event": false,
+    "reason": "Different assets: Meta stock vs. silver price",
+    "checked_at": "2026-12-22T04:41:26.860250+00:00",
+    "frage_a": "Will Meta (META) close above $750 on December 22?",
+    "frage_b": "Will the silver close price be above 41.549 USD/ounce on December 22, 2026 at 1:00 AM ET? - Above $41.549"
+  },
+  "polymarket:7889503__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Different scope: specific region (Nouvelle-Calédonie) vs. entire France",
+    "checked_at": "2026-12-22T04:41:26.860250+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Nouvelle-Calédonie?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7122186__predictit:9099:36391": {
+    "same_event": false,
+    "reason": "Different questions: nominee vs. party winner",
+    "checked_at": "2026-12-22T04:41:26.860250+00:00",
+    "frage_a": "Will De'Keither Stamps be the Democratic nominee for Mississippi Governor?",
+    "frage_b": "Which party will win the 2027 Mississippi governor election? - Democratic"
+  },
+  "polymarket:7122184__predictit:9099:36391": {
+    "same_event": false,
+    "reason": "Different questions: nominee vs. party winner",
+    "checked_at": "2026-12-22T04:41:26.860250+00:00",
+    "frage_a": "Will Mike Espy be the Democratic nominee for Mississippi Governor?",
+    "frage_b": "Which party will win the 2027 Mississippi governor election? - Democratic"
   }
 }
