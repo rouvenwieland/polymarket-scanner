@@ -46800,5 +46800,19 @@
     "checked_at": "2026-12-22T04:41:26.860250+00:00",
     "frage_a": "Will Mike Espy be the Democratic nominee for Mississippi Governor?",
     "frage_b": "Which party will win the 2027 Mississippi governor election? - Democratic"
+  },
+  "kalshi:KXTEMPNYCHS-26DEC2204-T37.99__polymarket:7348610": {
+    "same_event": false,
+    "reason": "Umgekehrte Polarität: 'Snow' vs. 'above 37.99°' sind gegensätzliche Bedingungen, nicht gleichwertige",
+    "checked_at": "2026-12-22T08:52:36.517959+00:00",
+    "frage_a": "Will it snow in New York City on Christmas 2026?",
+    "frage_b": "Will the temp in New York City be above 37.99° on Dec 22, 2026 at 4am EST? - 38° or above"
+  },
+  "polymarket:7888881__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: frage_a spezifiziert Lot-et-Garonne und Mélenchon, frage_b ist allgemei",
+    "checked_at": "2026-12-22T08:52:36.517959+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Lot-et-Garonne?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
   }
 }
