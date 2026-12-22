@@ -46814,5 +46814,33 @@
     "checked_at": "2026-12-22T08:52:36.517959+00:00",
     "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Lot-et-Garonne?",
     "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7888492__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Different constituencies and different vote rounds (first round vs. next election)",
+    "checked_at": "2026-12-22T12:48:56.820703+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Eure-et-Loir?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7888642__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Different constituencies and different vote rounds (first round vs. next election)",
+    "checked_at": "2026-12-22T12:48:56.820703+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Ille-et-Vilaine?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7889490__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Different constituencies and different vote rounds (first round vs. next election)",
+    "checked_at": "2026-12-22T12:48:56.820703+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Wallis-et-Futuna?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:910096__predictit:8899:36770": {
+    "same_event": false,
+    "reason": "Different candidates and different positions (Secretary General vs. UN Secretary General)",
+    "checked_at": "2026-12-22T12:48:56.820703+00:00",
+    "frage_a": "Will Colombe Cahen-Salvador be the next Secretary General of the United Nations?",
+    "frage_b": "Who will be selected the next Secretary-General of the United Nations? - Lana Nusseibeh"
   }
 }
