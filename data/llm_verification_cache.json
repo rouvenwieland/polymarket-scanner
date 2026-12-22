@@ -46856,5 +46856,19 @@
     "checked_at": "2026-12-22T16:51:57.503329+00:00",
     "frage_a": "Will Carolyn Rodrigues-Birkett be the next Secretary-General of the United Nations?",
     "frage_b": "Who will be selected the next Secretary-General of the United Nations? - Lana Nusseibeh"
+  },
+  "polymarket:3347397__predictit:8152:36805": {
+    "same_event": false,
+    "reason": "Different candidates and different events: Thune vs. McEntee; one is about announcing a run, the其他关于",
+    "checked_at": "2026-12-22T20:46:47.382546+00:00",
+    "frage_a": "Will John Thune announce a presidential run before 2028?",
+    "frage_b": "Who will win the 2028 Republican presidential nomination? - John McEntee"
+  },
+  "polymarket:7889194__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different geographical scope: Rhône vs. entire France; one is first-round votes, the other is next (",
+    "checked_at": "2026-12-22T20:46:47.382546+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Rhône?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
   }
 }
