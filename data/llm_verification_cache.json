@@ -46884,5 +46884,12 @@
     "checked_at": "2026-12-23T00:39:45.736595+00:00",
     "frage_a": "Will Kim Kardashian announce a Presidential run before 2028?",
     "frage_b": "Will Stephen A. Smith announce a run for president before 2028?"
+  },
+  "polymarket:3347394__predictit:8599:33865": {
+    "same_event": false,
+    "reason": "Unterschiedliche Personen (Elon Musk vs. Stephen A. Smith)",
+    "checked_at": "2026-12-23T04:43:52.335023+00:00",
+    "frage_a": "Will Elon Musk announce a presidential run before 2028?",
+    "frage_b": "Will Stephen A. Smith announce a run for president before 2028?"
   }
 }
