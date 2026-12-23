@@ -46891,5 +46891,19 @@
     "checked_at": "2026-12-23T04:43:52.335023+00:00",
     "frage_a": "Will Elon Musk announce a presidential run before 2028?",
     "frage_b": "Will Stephen A. Smith announce a run for president before 2028?"
+  },
+  "polymarket:7888616__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different constituencies (Gers vs. general election), and 'most votes in first round' vs. 'win the总统",
+    "checked_at": "2026-12-23T08:49:19.510806+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Gers?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7889341__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Different constituencies (Vendée vs. general election), and 'most votes in first round' vs. 'win the",
+    "checked_at": "2026-12-23T08:49:19.510806+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Vendée?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
   }
 }
