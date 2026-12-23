@@ -47024,5 +47024,33 @@
     "checked_at": "2026-12-23T16:49:39.989541+00:00",
     "frage_a": "Will Meta (META) close above $710 on December 24?",
     "frage_b": "Will the WTI Oil close price be above 79.29 USD/barrel on December 23, 2026 at 1:00 PM ET? - Above $79.29"
+  },
+  "polymarket:7888704__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Different electoral context: first round in Loire-Atlantique vs. overall election; also, one asks if",
+    "checked_at": "2026-12-23T20:46:55.232715+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Loire-Atlantique?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7888676__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different electoral context: first round in Landes vs. overall election; also, one asks if",
+    "checked_at": "2026-12-23T20:46:55.232715+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Landes?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7516698__predictit:8181:32068": {
+    "same_event": false,
+    "reason": "Different events: Taiwanese vs. US presidential election",
+    "checked_at": "2026-12-23T20:46:55.232715+00:00",
+    "frage_a": "Will Lu Shiow-yen win the KMT nomination to contest the 2028 Taiwanese presidential election?",
+    "frage_b": "Which party will win the 2028 US presidential election? - Democratic"
+  },
+  "polymarket:6658937__predictit:8153:36818": {
+    "same_event": false,
+    "reason": "Different events: Nevada primary vs. national Democratic nomination",
+    "checked_at": "2026-12-23T20:46:55.232715+00:00",
+    "frage_a": "Will Abdul El-Sayed win the Nevada Democratic primary?",
+    "frage_b": "Who will win the 2028 Democratic presidential nomination? - Abdul El-Sayed"
   }
 }
