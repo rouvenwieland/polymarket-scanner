@@ -46905,5 +46905,117 @@
     "checked_at": "2026-12-23T08:49:19.510806+00:00",
     "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Vendée?",
     "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "kalshi:KXWTIH-26DEC2309-T79.79__polymarket:7913198": {
+    "same_event": false,
+    "reason": "Unterschiedliche Preise: $110 vs. $79.79",
+    "checked_at": "2026-12-23T12:50:30.768292+00:00",
+    "frage_a": "Will WTI Crude Oil (WTI) hit (HIGH) $110 Week of December 21 2026?",
+    "frage_b": "Will the WTI Oil close price be above 79.79 USD/barrel on December 23, 2026 at 9:00 AM ET? - Above $79.79"
+  },
+  "kalshi:KXWTIH-26DEC2309-T79.79__polymarket:7913206": {
+    "same_event": false,
+    "reason": "Unterschiedliche Preise: $70 vs. $79.79",
+    "checked_at": "2026-12-23T12:50:30.768292+00:00",
+    "frage_a": "Will WTI Crude Oil (WTI) hit (LOW) $70 Week of December 21 2026?",
+    "frage_b": "Will the WTI Oil close price be above 79.79 USD/barrel on December 23, 2026 at 9:00 AM ET? - Above $79.79"
+  },
+  "kalshi:KXWTIH-26DEC2309-T79.79__polymarket:7913199": {
+    "same_event": false,
+    "reason": "Unterschiedliche Preise: $105 vs. $79.79",
+    "checked_at": "2026-12-23T12:50:30.768292+00:00",
+    "frage_a": "Will WTI Crude Oil (WTI) hit (HIGH) $105 Week of December 21 2026?",
+    "frage_b": "Will the WTI Oil close price be above 79.79 USD/barrel on December 23, 2026 at 9:00 AM ET? - Above $79.79"
+  },
+  "kalshi:KXWTIH-26DEC2309-T79.79__polymarket:7913207": {
+    "same_event": false,
+    "reason": "Unterschiedliche Preise: $65 vs. $79.79",
+    "checked_at": "2026-12-23T12:50:30.768292+00:00",
+    "frage_a": "Will WTI Crude Oil (WTI) hit (LOW) $65 Week of December 21 2026?",
+    "frage_b": "Will the WTI Oil close price be above 79.79 USD/barrel on December 23, 2026 at 9:00 AM ET? - Above $79.79"
+  },
+  "kalshi:KXWTIH-26DEC2309-T79.79__polymarket:7913201": {
+    "same_event": false,
+    "reason": "Unterschiedliche Preise: $95 vs. $79.79",
+    "checked_at": "2026-12-23T12:50:30.768292+00:00",
+    "frage_a": "Will WTI Crude Oil (WTI) hit (HIGH) $95 Week of December 21 2026?",
+    "frage_b": "Will the WTI Oil close price be above 79.79 USD/barrel on December 23, 2026 at 9:00 AM ET? - Above $79.79"
+  },
+  "kalshi:KXWTIH-26DEC2309-T79.79__polymarket:7913208": {
+    "same_event": false,
+    "reason": "Unterschiedliche Preise (LOW $60 vs. above $79.79), unterschiedliche Schwellen",
+    "checked_at": "2026-12-23T12:50:30.768292+00:00",
+    "frage_a": "Will WTI Crude Oil (WTI) hit (LOW) $60 Week of December 21 2026?",
+    "frage_b": "Will the WTI Oil close price be above 79.79 USD/barrel on December 23, 2026 at 9:00 AM ET? - Above $79.79"
+  },
+  "kalshi:KXWTIH-26DEC2309-T79.79__polymarket:7913209": {
+    "same_event": false,
+    "reason": "Unterschiedliche Preise (LOW $55 vs. above $79.79), unterschiedliche Schwellen",
+    "checked_at": "2026-12-23T12:50:30.768292+00:00",
+    "frage_a": "Will WTI Crude Oil (WTI) hit (LOW) $55 Week of December 21 2026?",
+    "frage_b": "Will the WTI Oil close price be above 79.79 USD/barrel on December 23, 2026 at 9:00 AM ET? - Above $79.79"
+  },
+  "kalshi:KXWTIH-26DEC2309-T79.79__polymarket:7913210": {
+    "same_event": false,
+    "reason": "Unterschiedliche Preise (LOW $50 vs. above $79.79), unterschiedliche Schwellen",
+    "checked_at": "2026-12-23T12:50:30.768292+00:00",
+    "frage_a": "Will WTI Crude Oil (WTI) hit (LOW) $50 Week of December 21 2026?",
+    "frage_b": "Will the WTI Oil close price be above 79.79 USD/barrel on December 23, 2026 at 9:00 AM ET? - Above $79.79"
+  },
+  "kalshi:KXWTIH-26DEC2309-T79.79__polymarket:7913202": {
+    "same_event": false,
+    "reason": "Unterschiedliche Preise (HIGH $90 vs. above $79.79), unterschiedliche Schwellen",
+    "checked_at": "2026-12-23T12:50:30.768292+00:00",
+    "frage_a": "Will WTI Crude Oil (WTI) hit (HIGH) $90 Week of December 21 2026?",
+    "frage_b": "Will the WTI Oil close price be above 79.79 USD/barrel on December 23, 2026 at 9:00 AM ET? - Above $79.79"
+  },
+  "kalshi:KXWTIH-26DEC2309-T79.79__polymarket:7913197": {
+    "same_event": false,
+    "reason": "Unterschiedliche Preise (HIGH $115 vs. above $79.79), unterschiedliche Schwellen",
+    "checked_at": "2026-12-23T12:50:30.768292+00:00",
+    "frage_a": "Will WTI Crude Oil (WTI) hit (HIGH) $115 Week of December 21 2026?",
+    "frage_b": "Will the WTI Oil close price be above 79.79 USD/barrel on December 23, 2026 at 9:00 AM ET? - Above $79.79"
+  },
+  "kalshi:KXWTIH-26DEC2309-T79.79__polymarket:7913200": {
+    "same_event": false,
+    "reason": "Unterschiedliche Preise ($100 vs $79.79) und Zeitpunkte (Week of Dec 21 vs Dec 23 at 9:00 AM)",
+    "checked_at": "2026-12-23T12:50:30.768292+00:00",
+    "frage_a": "Will WTI Crude Oil (WTI) hit (HIGH) $100 Week of December 21 2026?",
+    "frage_b": "Will the WTI Oil close price be above 79.79 USD/barrel on December 23, 2026 at 9:00 AM ET? - Above $79.79"
+  },
+  "kalshi:KXWTIH-26DEC2309-T79.89__polymarket:7982594": {
+    "same_event": false,
+    "reason": "Unterschiedliche Preise ($89 vs $79.89) und Zeitpunkt (Dec 23 vs Dec 23, 2026) - Jahr fehlt in frage",
+    "checked_at": "2026-12-23T12:50:30.768292+00:00",
+    "frage_a": "WTI Crude Oil (WTI) closes above $89 on December 23?",
+    "frage_b": "Will the WTI Oil close price be above 79.89 USD/barrel on December 23, 2026 at 9:00 AM ET? - Above $79.89"
+  },
+  "kalshi:KXWTIH-26DEC2309-T79.79__polymarket:7913205": {
+    "same_event": false,
+    "reason": "Gegensätzliche Polarität (LOW $75 vs ABOVE $79.79) - nicht gleich",
+    "checked_at": "2026-12-23T12:50:30.768292+00:00",
+    "frage_a": "Will WTI Crude Oil (WTI) hit (LOW) $75 Week of December 21 2026?",
+    "frage_b": "Will the WTI Oil close price be above 79.79 USD/barrel on December 23, 2026 at 9:00 AM ET? - Above $79.79"
+  },
+  "kalshi:KXWTIH-26DEC2309-T80.19__polymarket:7982596": {
+    "same_event": false,
+    "reason": "Unterschiedliche Preise ($87 vs $80.19) und Zeitpunkt (Dec 23 vs Dec 23, 2026) - Jahr fehlt in frage",
+    "checked_at": "2026-12-23T12:50:30.768292+00:00",
+    "frage_a": "WTI Crude Oil (WTI) closes above $87 on December 23?",
+    "frage_b": "Will the WTI Oil close price be above 80.19 USD/barrel on December 23, 2026 at 9:00 AM ET? - Above $80.19"
+  },
+  "kalshi:KXWTIH-26DEC2309-T80.09__polymarket:7982597": {
+    "same_event": false,
+    "reason": "Unterschiedliche Preise ($86 vs $80.09) und Zeitpunkt (Dec 23 vs Dec 23, 2026) - Jahr fehlt in frage",
+    "checked_at": "2026-12-23T12:50:30.768292+00:00",
+    "frage_a": "WTI Crude Oil (WTI) closes above $86 on December 23?",
+    "frage_b": "Will the WTI Oil close price be above 80.09 USD/barrel on December 23, 2026 at 9:00 AM ET? - Above $80.09"
+  },
+  "kalshi:KXWTIH-26DEC2309-T80.29__polymarket:7982598": {
+    "same_event": false,
+    "reason": "Unterschiedliche Schwelle: $85 vs. $80.29; unterschiedliche Preise, auch wenn Datum gleich",
+    "checked_at": "2026-12-23T12:50:30.768292+00:00",
+    "frage_a": "WTI Crude Oil (WTI) closes above $85 on December 23?",
+    "frage_b": "Will the WTI Oil close price be above 80.29 USD/barrel on December 23, 2026 at 9:00 AM ET? - Above $80.29"
   }
 }
