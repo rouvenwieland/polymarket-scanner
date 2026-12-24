@@ -47073,5 +47073,19 @@
     "checked_at": "2026-12-24T04:40:51.507171+00:00",
     "frage_a": "Will John King be the 2028 Republican nominee for Senate in Georgia?",
     "frage_b": "Which party will control the US Senate after 2028? - Republican"
+  },
+  "kalshi:KXTEMPNYCHS-26DEC2408-T65.99__polymarket:7348610": {
+    "same_event": false,
+    "reason": "Different weather thresholds; snow vs. temperature above 65.99°; not logically equivalent",
+    "checked_at": "2026-12-24T12:50:10.197446+00:00",
+    "frage_a": "Will it snow in New York City on Christmas 2026?",
+    "frage_b": "Will the temp in New York City be above 65.99° on Dec 24, 2026 at 8am EST? - 66° or above"
+  },
+  "kalshi:KXWTIH-26DEC2409-T79.19__polymarket:8008678": {
+    "same_event": false,
+    "reason": "Different price thresholds ($80 vs. $79.19); not the same event",
+    "checked_at": "2026-12-24T12:50:10.197446+00:00",
+    "frage_a": "WTI Crude Oil (WTI) closes above $80 on December 24?",
+    "frage_b": "Will the WTI Oil close price be above 79.19 USD/barrel on December 24, 2026 at 9:00 AM ET? - Above $79.19"
   }
 }
