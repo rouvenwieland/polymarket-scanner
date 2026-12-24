@@ -47052,5 +47052,19 @@
     "checked_at": "2026-12-23T20:46:55.232715+00:00",
     "frage_a": "Will Abdul El-Sayed win the Nevada Democratic primary?",
     "frage_b": "Who will win the 2028 Democratic presidential nomination? - Abdul El-Sayed"
+  },
+  "polymarket:7889031__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Different electoral districts (Haute-Marne vs. national) and different focus (first round vote vs.总体",
+    "checked_at": "2026-12-24T00:44:14.414601+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Haute-Marne?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7888185__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different electoral districts (Alpes-Maritimes vs. national) and different focus (first round votevs",
+    "checked_at": "2026-12-24T00:44:14.414601+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Alpes-Maritimes?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
   }
 }
