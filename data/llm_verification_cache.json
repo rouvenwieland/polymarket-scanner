@@ -47066,5 +47066,12 @@
     "checked_at": "2026-12-24T00:44:14.414601+00:00",
     "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Alpes-Maritimes?",
     "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7836216__predictit:9095:36376": {
+    "same_event": false,
+    "reason": "UMGEKEHRTE POLARITÄT: 'Will John King be nominee' ist ein spezifischer Kandidat, während 'whichparty",
+    "checked_at": "2026-12-24T04:40:51.507171+00:00",
+    "frage_a": "Will John King be the 2028 Republican nominee for Senate in Georgia?",
+    "frage_b": "Which party will control the US Senate after 2028? - Republican"
   }
 }
