@@ -47129,5 +47129,12 @@
     "checked_at": "2026-12-25T12:46:38.746546+00:00",
     "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Isère?",
     "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:5790715__predictit:9098:36388": {
+    "same_event": false,
+    "reason": "UMGEKEHRTE POLARITÄT: 'Will James Comer be the Republican nominee?' vs. 'Which party wins?' – die Fr",
+    "checked_at": "2026-12-25T20:59:09.256694+00:00",
+    "frage_a": "Will James Comer be the Republican nominee for Kentucky Governor?",
+    "frage_b": "Which party will win the 2027 Kentucky governor election? - Republican"
   }
 }
