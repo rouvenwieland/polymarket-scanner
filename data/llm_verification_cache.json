@@ -47122,5 +47122,12 @@
     "checked_at": "2026-12-25T08:47:46.916200+00:00",
     "frage_a": "Will Carolyn Rodrigues-Birkett be the next Secretary-General of the United Nations?",
     "frage_b": "Who will be selected the next Secretary-General of the United Nations? - Rebeca Grynspan"
+  },
+  "polymarket:7888662__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Different geographical scope (Isère vs. entire France) and different event focus (first round vs. no",
+    "checked_at": "2026-12-25T12:46:38.746546+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Isère?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
   }
 }
