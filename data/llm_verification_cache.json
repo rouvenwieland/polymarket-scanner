@@ -47094,5 +47094,19 @@
     "checked_at": "2026-12-24T16:50:59.728084+00:00",
     "frage_a": "Will it snow in New York City on Christmas 2026?",
     "frage_b": "Will the temp in New York City be above 66.99° on Dec 24, 2026 at 12pm EST? - 67° or above"
+  },
+  "polymarket:910096__predictit:8899:35419": {
+    "same_event": false,
+    "reason": "Different candidates specified; Colombe Cahen-Salvador vs. Rebeca Grynspan",
+    "checked_at": "2026-12-25T00:44:44.399077+00:00",
+    "frage_a": "Will Colombe Cahen-Salvador be the next Secretary General of the United Nations?",
+    "frage_b": "Who will be selected the next Secretary-General of the United Nations? - Rebeca Grynspan"
+  },
+  "polymarket:7888187__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Different election rounds and regions; first round in Alpes-Maritimes vs. next presidential election",
+    "checked_at": "2026-12-25T00:44:44.399077+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Alpes-Maritimes?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
   }
 }
