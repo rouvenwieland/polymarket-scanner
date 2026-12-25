@@ -47108,5 +47108,12 @@
     "checked_at": "2026-12-25T00:44:44.399077+00:00",
     "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Alpes-Maritimes?",
     "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7538724__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Different election rounds and geographic scope; Frage A specifies first round in Pays de la Loire,Fr",
+    "checked_at": "2026-12-25T04:42:49.787617+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Pays de la Loire?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
   }
 }
