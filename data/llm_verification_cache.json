@@ -47115,5 +47115,12 @@
     "checked_at": "2026-12-25T04:42:49.787617+00:00",
     "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Pays de la Loire?",
     "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:2038082__predictit:8899:35419": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: Carolyn Rodrigues-Birkett vs. Rebeca Grynspan",
+    "checked_at": "2026-12-25T08:47:46.916200+00:00",
+    "frage_a": "Will Carolyn Rodrigues-Birkett be the next Secretary-General of the United Nations?",
+    "frage_b": "Who will be selected the next Secretary-General of the United Nations? - Rebeca Grynspan"
   }
 }
