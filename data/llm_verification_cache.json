@@ -47150,5 +47150,33 @@
     "checked_at": "2026-12-26T00:59:02.765817+00:00",
     "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Mayenne?",
     "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7888617__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Different departments (Gers vs. unspecified) and different scope (first round vote vs. overall win)",
+    "checked_at": "2026-12-26T05:03:07.344303+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Gers?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7889207__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Different departments (Saône-et-Loire vs. unspecified) and different scope (first round vote vs.整体)",
+    "checked_at": "2026-12-26T05:03:07.344303+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Saône-et-Loire?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7890139__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Different departments (Aveyron vs. unspecified) and different scope (first round vote vs. overall)",
+    "checked_at": "2026-12-26T05:03:07.344303+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Aveyron?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:4592057__predictit:9112:36426": {
+    "same_event": true,
+    "reason": "Same candidate, same election, same outcome (win/elected)",
+    "checked_at": "2026-12-26T05:03:07.344303+00:00",
+    "frage_a": "Will Susana Mendoza win the 2027 Chicago mayoral election?",
+    "frage_b": "Who will be elected Chicago mayor in 2027? - Susana Mendoza"
   }
 }
