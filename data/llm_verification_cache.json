@@ -47178,5 +47178,12 @@
     "checked_at": "2026-12-26T05:03:07.344303+00:00",
     "frage_a": "Will Susana Mendoza win the 2027 Chicago mayoral election?",
     "frage_b": "Who will be elected Chicago mayor in 2027? - Susana Mendoza"
+  },
+  "polymarket:7889385__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Gebietskörperschaften (Essonne vs. gesamt Frankreich)",
+    "checked_at": "2026-12-26T13:01:23.475680+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Essonne?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
   }
 }
