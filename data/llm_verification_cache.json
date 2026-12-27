@@ -47192,5 +47192,61 @@
     "checked_at": "2026-12-27T04:57:03.312249+00:00",
     "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Ain?",
     "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:1124797__predictit:9207:36827": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse: Auflösung von NATO vs. Austritt eines Landes aus NATO",
+    "checked_at": "2026-12-27T17:26:48.534085+00:00",
+    "frage_a": "NATO dissolves before 2027?",
+    "frage_b": "Will any country announce that it is leaving NATO in 2027?"
+  },
+  "polymarket:665243__predictit:9207:36827": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse: Artikel 5 vs. Austritt eines Landes aus NATO",
+    "checked_at": "2026-12-27T17:26:48.534085+00:00",
+    "frage_a": "NATO article 5 before 2027?",
+    "frage_b": "Will any country announce that it is leaving NATO in 2027?"
+  },
+  "polymarket:891579__predictit:9207:36827": {
+    "same_event": false,
+    "reason": "Unterschiedliche Organisationen: EU vs. NATO",
+    "checked_at": "2026-12-27T17:26:48.534085+00:00",
+    "frage_a": "Any country withdraws from EU before 2027?",
+    "frage_b": "Will any country announce that it is leaving NATO in 2027?"
+  },
+  "polymarket:693940__predictit:9207:36827": {
+    "same_event": false,
+    "reason": "Unterschiedliche Unternehmen/Themen: MicroStrategy vs. NATO-Austritt",
+    "checked_at": "2026-12-27T17:26:48.534085+00:00",
+    "frage_a": "Will MicroStrategy announce bankruptcy before 2027?",
+    "frage_b": "Will any country announce that it is leaving NATO in 2027?"
+  },
+  "polymarket:676830__predictit:9207:36827": {
+    "same_event": false,
+    "reason": "Unterschiedliche Unternehmen/Themen: MicroStrategy vs. NATO-Austritt",
+    "checked_at": "2026-12-27T17:26:48.534085+00:00",
+    "frage_a": "Will MicroStrategy announce bankruptcy before 2027?",
+    "frage_b": "Will any country announce that it is leaving NATO in 2027?"
+  },
+  "polymarket:693967__predictit:9207:36827": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse: AI-Unternehmen vs. Nationen aus NATO",
+    "checked_at": "2026-12-27T17:26:48.534085+00:00",
+    "frage_a": "Will Perplexity AI announce bankruptcy before 2027?",
+    "frage_b": "Will any country announce that it is leaving NATO in 2027?"
+  },
+  "polymarket:700386__predictit:9207:36827": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse: Unternehmen vs. Nationen aus NATO",
+    "checked_at": "2026-12-27T17:26:48.534085+00:00",
+    "frage_a": "Will Carvana announce bankruptcy before 2027?",
+    "frage_b": "Will any country announce that it is leaving NATO in 2027?"
+  },
+  "polymarket:7592399__predictit:9147:36603": {
+    "same_event": false,
+    "reason": "Unterschiedliche Personen: Assange vs. Jensen Huang",
+    "checked_at": "2026-12-27T17:26:48.534085+00:00",
+    "frage_a": "Will Trump pardon Julian Assange before 2028?",
+    "frage_b": "Will Trump pardon Jensen Huang before 2028?"
   }
 }
