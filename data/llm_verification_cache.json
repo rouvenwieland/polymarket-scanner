@@ -47185,5 +47185,12 @@
     "checked_at": "2026-12-26T13:01:23.475680+00:00",
     "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Essonne?",
     "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7888153__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Gebietskörperschaften (Ain vs. gesamt Frankreich) und unterschiedliche Wettarten (n",
+    "checked_at": "2026-12-27T04:57:03.312249+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Ain?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
   }
 }
