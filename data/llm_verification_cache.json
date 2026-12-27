@@ -47248,5 +47248,12 @@
     "checked_at": "2026-12-27T17:26:48.534085+00:00",
     "frage_a": "Will Trump pardon Julian Assange before 2028?",
     "frage_b": "Will Trump pardon Jensen Huang before 2028?"
+  },
+  "polymarket:7888569__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Different electoral context: first round vs. overall election; different regions and voting rounds",
+    "checked_at": "2026-12-27T21:01:49.736361+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Corse-du-Sud?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
   }
 }
