@@ -47290,5 +47290,19 @@
     "checked_at": "2026-12-28T09:17:00.119688+00:00",
     "frage_a": "Will Austin Scott be the 2028 Republican nominee for Senate in Georgia?",
     "frage_b": "Which party will control the US Senate after 2028? - Republican"
+  },
+  "kalshi:KXWTIH-26DEC2813-T77.79__polymarket:8023025": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse: WTI-Oil vs. Meta-Aktie",
+    "checked_at": "2026-12-28T17:07:50.027572+00:00",
+    "frage_a": "WTI Crude Oil (WTI) closes above $79 on December 28?",
+    "frage_b": "Will the WTI Oil close price be above 77.79 USD/barrel on December 28, 2026 at 1:00 PM ET? - Above $77.79"
+  },
+  "kalshi:KXWTIH-26DEC2813-T77.59__polymarket:8089370": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse: WTI-Oil vs. Meta-Aktie",
+    "checked_at": "2026-12-28T17:07:50.027572+00:00",
+    "frage_a": "Will Meta (META) close above $710 on December 29?",
+    "frage_b": "Will the WTI Oil close price be above 77.59 USD/barrel on December 28, 2026 at 1:00 PM ET? - Above $77.59"
   }
 }
