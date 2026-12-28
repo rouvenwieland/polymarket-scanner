@@ -47262,5 +47262,26 @@
     "checked_at": "2026-12-28T01:01:54.418962+00:00",
     "frage_a": "Will JC Penney announce bankruptcy before 2027?",
     "frage_b": "Will any country announce that it is leaving NATO in 2027?"
+  },
+  "polymarket:7836220__predictit:9095:36376": {
+    "same_event": false,
+    "reason": "Different candidates; Brian Jack not a known figure; outcome of one nominee does not guarantee party",
+    "checked_at": "2026-12-28T05:06:46.338022+00:00",
+    "frage_a": "Will Brian Jack be the 2028 Republican nominee for Senate in Georgia?",
+    "frage_b": "Which party will control the US Senate after 2028? - Republican"
+  },
+  "polymarket:7836213__predictit:9095:36376": {
+    "same_event": false,
+    "reason": "Different candidates; Buddy Carter not the same as Brian Jack; outcome of one nominee does not imply",
+    "checked_at": "2026-12-28T05:06:46.338022+00:00",
+    "frage_a": "Will Buddy Carter be the 2028 Republican nominee for Senate in Georgia?",
+    "frage_b": "Which party will control the US Senate after 2028? - Republican"
+  },
+  "polymarket:7836217__predictit:9095:36376": {
+    "same_event": false,
+    "reason": "Different candidates; Marjorie Taylor Greene is a different person from Brian or Buddy Carter; not a",
+    "checked_at": "2026-12-28T05:06:46.338022+00:00",
+    "frage_a": "Will Marjorie Taylor Greene be the 2028 Republican nominee for Senate in Georgia?",
+    "frage_b": "Which party will control the US Senate after 2028? - Republican"
   }
 }
