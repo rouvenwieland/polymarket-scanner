@@ -47311,5 +47311,12 @@
     "checked_at": "2026-12-28T21:03:13.127564+00:00",
     "frage_a": "Will Trump pardon Himself before 2028?",
     "frage_b": "Will Trump pardon Elon Musk before 2028?"
+  },
+  "polymarket:7592416__predictit:9147:36603": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: Ryan Salame vs. Jensen Huang",
+    "checked_at": "2026-12-29T05:07:41.514979+00:00",
+    "frage_a": "Will Trump pardon Ryan Salame before 2028?",
+    "frage_b": "Will Trump pardon Jensen Huang before 2028?"
   }
 }
