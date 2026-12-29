@@ -47332,5 +47332,33 @@
     "checked_at": "2026-12-29T13:19:37.739241+00:00",
     "frage_a": "Will Meta (META) close above $720 on December 29?",
     "frage_b": "Will the WTI Oil close price be above 77.99 USD/barrel on December 29, 2026 at 9:00 AM ET? - Above $77.99"
+  },
+  "kalshi:KXWTIH-26DEC2912-T77.69__polymarket:8111549": {
+    "same_event": false,
+    "reason": "Unterschiedliche Preise ($80 vs $77.69) und unterschiedliche Datumsangaben (30. Dez. vs 29. Dez. 202",
+    "checked_at": "2026-12-29T17:13:39.451056+00:00",
+    "frage_a": "WTI Crude Oil (WTI) closes above $80 on December 30?",
+    "frage_b": "Will the WTI Oil close price be above 77.69 USD/barrel on December 29, 2026 at 12:00 PM ET? - Above $77.69"
+  },
+  "kalshi:KXWTIH-26DEC2912-T77.89__polymarket:8111547": {
+    "same_event": false,
+    "reason": "Unterschiedliche Preise ($82 vs $77.89) und unterschiedliche Datumsangaben (30. Dez. vs 29. Dez. 202",
+    "checked_at": "2026-12-29T17:13:39.451056+00:00",
+    "frage_a": "WTI Crude Oil (WTI) closes above $82 on December 30?",
+    "frage_b": "Will the WTI Oil close price be above 77.89 USD/barrel on December 29, 2026 at 12:00 PM ET? - Above $77.89"
+  },
+  "kalshi:KXWTIH-26DEC2913-T77.89__polymarket:8111546": {
+    "same_event": false,
+    "reason": "Unterschiedliche Preise ($83 vs $77.89) und unterschiedliche Zeitpunkte (12:00 PM vs 1:00 PM ET)",
+    "checked_at": "2026-12-29T17:13:39.451056+00:00",
+    "frage_a": "WTI Crude Oil (WTI) closes above $83 on December 30?",
+    "frage_b": "Will the WTI Oil close price be above 77.89 USD/barrel on December 29, 2026 at 1:00 PM ET? - Above $77.89"
+  },
+  "kalshi:KXWTIH-26DEC2913-T77.89__polymarket:8111501": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse (Meta vs WTI Oil), keine Übereinstimmung",
+    "checked_at": "2026-12-29T17:13:39.451056+00:00",
+    "frage_a": "Will Meta (META) close above $710 on December 30?",
+    "frage_b": "Will the WTI Oil close price be above 77.89 USD/barrel on December 29, 2026 at 1:00 PM ET? - Above $77.89"
   }
 }
