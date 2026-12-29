@@ -47318,5 +47318,19 @@
     "checked_at": "2026-12-29T05:07:41.514979+00:00",
     "frage_a": "Will Trump pardon Ryan Salame before 2028?",
     "frage_b": "Will Trump pardon Jensen Huang before 2028?"
+  },
+  "kalshi:KXWTIH-26DEC2909-T79.09__polymarket:8089419": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse: WTI Öl vs. Meta-Aktie",
+    "checked_at": "2026-12-29T13:19:37.739241+00:00",
+    "frage_a": "WTI Crude Oil (WTI) closes above $79 on December 29?",
+    "frage_b": "Will the WTI Oil close price be above 79.09 USD/barrel on December 29, 2026 at 9:00 AM ET? - Above $79.09"
+  },
+  "kalshi:KXWTIH-26DEC2909-T77.99__polymarket:8089371": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse: WTI Öl vs. Meta-Aktie",
+    "checked_at": "2026-12-29T13:19:37.739241+00:00",
+    "frage_a": "Will Meta (META) close above $720 on December 29?",
+    "frage_b": "Will the WTI Oil close price be above 77.99 USD/barrel on December 29, 2026 at 9:00 AM ET? - Above $77.99"
   }
 }
