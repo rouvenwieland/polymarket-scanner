@@ -47402,5 +47402,19 @@
     "checked_at": "2026-12-30T13:20:50.680885+00:00",
     "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Alpes-Maritimes?",
     "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7888908__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Different outcomes: one asks about winning votes in a specific constituency, the other about winning",
+    "checked_at": "2026-12-30T17:12:36.571049+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Maine-et-Loire?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:7836173__predictit:9105:36404": {
+    "same_event": false,
+    "reason": "One asks for number of states won (minimum 1), the other asks for which states Democrats win (binary",
+    "checked_at": "2026-12-30T17:12:36.571049+00:00",
+    "frage_a": "Will Democrats win the Mississippi, Louisiana, and Kentucky governorships?",
+    "frage_b": "2027 Governor races: how many of LA, KY, MS will Democrats win? - 1"
   }
 }
