@@ -47360,5 +47360,33 @@
     "checked_at": "2026-12-29T17:13:39.451056+00:00",
     "frage_a": "Will Meta (META) close above $710 on December 30?",
     "frage_b": "Will the WTI Oil close price be above 77.89 USD/barrel on December 29, 2026 at 1:00 PM ET? - Above $77.89"
+  },
+  "kalshi:KXSOLMINH-SOL-26DEC3004-5985__polymarket:4903979": {
+    "same_event": false,
+    "reason": "Different metrics (output price vs. trimmed mean) and different thresholds ($5 vs. $59.85); not the同",
+    "checked_at": "2026-12-30T09:15:15.252947+00:00",
+    "frage_a": "Will GPT Sol's output price be at or below $5 in 2026?",
+    "frage_b": "Will SOL’s trimmed mean be below $59.85 before 4 AM EST?"
+  },
+  "polymarket:8112085__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Question A asks about a specific department's performance; question B asks about overall winner; not",
+    "checked_at": "2026-12-30T09:15:15.252947+00:00",
+    "frage_a": "Will Hauts-de-Seine be David Lisnard’s best department in the first round of the 2027 French presidential election?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:8112052__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Question A asks about a specific department's performance; question B asks about overall winner; not",
+    "checked_at": "2026-12-30T09:15:15.252947+00:00",
+    "frage_a": "Will Val-de-Marne be Jean-Luc Mélenchon’s best department in the first round of the 2027 French presidential election?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7888261__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Question A asks about vote count in a specific department; question B asks about overall winner; not",
+    "checked_at": "2026-12-30T09:15:15.252947+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Bouches-du-Rhône?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
   }
 }
