@@ -47416,5 +47416,12 @@
     "checked_at": "2026-12-30T17:12:36.571049+00:00",
     "frage_a": "Will Democrats win the Mississippi, Louisiana, and Kentucky governorships?",
     "frage_b": "2027 Governor races: how many of LA, KY, MS will Democrats win? - 1"
+  },
+  "polymarket:7888644__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wettarten: Frage A bezieht sich auf eine spezifische Wahlrunde und Wahlkreis (erste",
+    "checked_at": "2026-12-30T21:07:45.169509+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Ille-et-Vilaine?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
   }
 }
