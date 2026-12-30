@@ -47388,5 +47388,19 @@
     "checked_at": "2026-12-30T09:15:15.252947+00:00",
     "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Bouches-du-Rhône?",
     "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7888900__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Different departments: Maine-et-Loire vs Alpes-Maritimes",
+    "checked_at": "2026-12-30T13:20:50.680885+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Maine-et-Loire?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7888181__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Different departments: Maine-et-Loire vs Alpes-Maritimes",
+    "checked_at": "2026-12-30T13:20:50.680885+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Alpes-Maritimes?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
   }
 }
