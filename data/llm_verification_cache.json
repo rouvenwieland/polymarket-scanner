@@ -47451,5 +47451,12 @@
     "checked_at": "2026-12-31T13:21:14.766529+00:00",
     "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Wallis-et-Futuna?",
     "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7889176__predictit:8766:36467": {
+    "same_event": false,
+    "reason": "Unterschiedliche Gebietskörperschaften: Pyrénées-Orientales vs. gesamte Wahl",
+    "checked_at": "2026-12-31T17:15:39.544656+00:00",
+    "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Pyrénées-Orientales?",
+    "frage_b": "Who will win the next French presidential election? - David Lisnard"
   }
 }
