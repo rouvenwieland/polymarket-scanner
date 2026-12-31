@@ -47444,5 +47444,12 @@
     "checked_at": "2026-12-31T05:12:01.353060+00:00",
     "frage_a": "Will Val-d'Oise be Jean-Luc Mélenchon’s best department in the first round of the 2027 French presidential election?",
     "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7889487__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wettarten: eine Frage bezieht sich auf eine spezifische Region (Wallis-et-Futuna) &",
+    "checked_at": "2026-12-31T13:21:14.766529+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Wallis-et-Futuna?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
   }
 }
