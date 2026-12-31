@@ -47430,5 +47430,19 @@
     "checked_at": "2026-12-31T01:17:55.072826+00:00",
     "frage_a": "Will Maine-et-Loire be David Lisnard’s best department in the first round of the 2027 French presidential election?",
     "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "kalshi:KXSILVERH-26DEC3101-T42.199__polymarket:7871853": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse (NVIDIA vs. Silberpreis), keine gemeinsame Polarisierung",
+    "checked_at": "2026-12-31T05:12:01.353060+00:00",
+    "frage_a": "Will NVIDIA close above its Jensen-return close by December 31, 2026?",
+    "frage_b": "Will the silver close price be above 42.199 USD/ounce on December 31, 2026 at 1:00 AM ET? - Above $42.199"
+  },
+  "polymarket:8112051__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Polaritäten: 'best department' vs. 'who will win' - keine exakte Gleichheit des Ere",
+    "checked_at": "2026-12-31T05:12:01.353060+00:00",
+    "frage_a": "Will Val-d'Oise be Jean-Luc Mélenchon’s best department in the first round of the 2027 French presidential election?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
   }
 }
