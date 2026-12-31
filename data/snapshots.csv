@@ -19262,3 +19262,4 @@ timestamp,market_id,frage,slug,yes_preis,no_preis,summe,volumen,liquiditaet,end_
 2026-12-31T02:19:04.675516+01:00,8069326,UTR: Kurumi Tamura vs. Moka Ito,utr-tamura-ito-2026-12-30,0.825,0.17,0.995,97.744561,347.3709,2027-01-07T01:00:00Z,schaetzung
 2026-12-31T14:22:34.480131+01:00,8118517,Spread: Commanders (-9.5),nfl-dal-was-2027-01-10-spread-home-9pt5,0.495,0.5,0.995,0.0,0.0525,2027-01-10T05:00:00Z,schaetzung
 2026-12-31T19:47:15.130210+01:00,8149182,Dylan Harper: Rebounds O/U 7.5,nba-sas-cha-2026-12-31-rebounds-dylan-harper-7pt5,0.075,0.92,0.995,0.0,2094.045,2026-12-31T18:00:00Z,schaetzung
+2026-12-31T22:47:03.866104+01:00,8149121,Spread: Cavaliers (-39.5),nba-lac-cle-2026-12-31-spread-home-39pt5,0.0295,0.97,0.9994999999999999,22.295082,2497.19451,2026-12-31T20:00:00Z,schaetzung
