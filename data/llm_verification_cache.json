@@ -47472,5 +47472,12 @@
     "checked_at": "2027-01-01T01:05:28.958357+00:00",
     "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Haute-Savoie?",
     "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
+  },
+  "polymarket:7889157__predictit:8766:34693": {
+    "same_event": false,
+    "reason": "Unterschiedliche Wettarten: Frage A bezieht sich auf eine spezifische Runde (erste Runde) und einen ",
+    "checked_at": "2027-01-01T16:57:54.226041+00:00",
+    "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Puy-de-Dôme?",
+    "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
   }
 }
