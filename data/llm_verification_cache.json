@@ -47458,5 +47458,19 @@
     "checked_at": "2026-12-31T17:15:39.544656+00:00",
     "frage_a": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Pyrénées-Orientales?",
     "frage_b": "Who will win the next French presidential election? - David Lisnard"
+  },
+  "polymarket:6703821__predictit:9086:36348": {
+    "same_event": false,
+    "reason": "Different entities (Senate cabinet/federal judge nominee vs. Supreme Court justice); different scope",
+    "checked_at": "2027-01-01T01:05:28.958357+00:00",
+    "frage_a": "Will the new Senate confirm a Trump Cabinet or federal judge nominee by January 31, 2027?",
+    "frage_b": "Will Congress confirm a new Supreme Court justice in 2027?"
+  },
+  "polymarket:7889224__predictit:8766:34694": {
+    "same_event": false,
+    "reason": "Different electoral rounds (first round vs. next election); different geographic scope (Haute-Savoie",
+    "checked_at": "2027-01-01T01:05:28.958357+00:00",
+    "frage_a": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Haute-Savoie?",
+    "frage_b": "Who will win the next French presidential election? - Marine Le Pen"
   }
 }
