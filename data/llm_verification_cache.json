@@ -47479,5 +47479,26 @@
     "checked_at": "2027-01-01T16:57:54.226041+00:00",
     "frage_a": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Puy-de-Dôme?",
     "frage_b": "Who will win the next French presidential election? - Jean-Luc Mélenchon"
+  },
+  "polymarket:7592398__predictit:9145:36593": {
+    "same_event": false,
+    "reason": "Unterschiedliche Personen (Roger Ver vs. Elon Musk)",
+    "checked_at": "2027-01-02T01:13:42.227305+00:00",
+    "frage_a": "Will Trump pardon Roger Ver before 2028?",
+    "frage_b": "Will Trump pardon Elon Musk before 2028?"
+  },
+  "polymarket:8099687__predictit:9199:36806": {
+    "same_event": false,
+    "reason": "Unterschiedliche Orte (Ireland vs. Greenland)",
+    "checked_at": "2027-01-02T01:13:42.227305+00:00",
+    "frage_a": "Will Donald Trump visit Ireland in 2027?",
+    "frage_b": "Will Trump visit Greenland in 2027?"
+  },
+  "polymarket:6762581__predictit:9094:36374": {
+    "same_event": false,
+    "reason": "Unterschiedliche Ereignisse (vollständige Parteisiege vs. nur House-Wahl)",
+    "checked_at": "2027-01-02T01:13:42.227305+00:00",
+    "frage_a": "Will the Republicans win the Presidency and House, and the Democrats the Senate in 2028?",
+    "frage_b": "Which party will win the US House in 2028? - Republican"
   }
 }
