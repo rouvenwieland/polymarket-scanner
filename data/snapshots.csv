@@ -19263,3 +19263,4 @@ timestamp,market_id,frage,slug,yes_preis,no_preis,summe,volumen,liquiditaet,end_
 2026-12-31T14:22:34.480131+01:00,8118517,Spread: Commanders (-9.5),nfl-dal-was-2027-01-10-spread-home-9pt5,0.495,0.5,0.995,0.0,0.0525,2027-01-10T05:00:00Z,schaetzung
 2026-12-31T19:47:15.130210+01:00,8149182,Dylan Harper: Rebounds O/U 7.5,nba-sas-cha-2026-12-31-rebounds-dylan-harper-7pt5,0.075,0.92,0.995,0.0,2094.045,2026-12-31T18:00:00Z,schaetzung
 2026-12-31T22:47:03.866104+01:00,8149121,Spread: Cavaliers (-39.5),nba-lac-cle-2026-12-31-spread-home-39pt5,0.0295,0.97,0.9994999999999999,22.295082,2497.19451,2026-12-31T20:00:00Z,schaetzung
+2027-01-02T02:14:47.696924+01:00,8170595,Kevin Porter Jr.: 3-Pointers Made O/U 1.5,nba-orl-det-2027-01-01-threes-kevin-porter-jr-1pt5,0.11,0.855,0.965,0.0,918.3515,2027-01-02T00:30:00Z,schaetzung
