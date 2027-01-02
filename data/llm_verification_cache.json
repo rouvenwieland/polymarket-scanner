@@ -47500,5 +47500,26 @@
     "checked_at": "2027-01-02T01:13:42.227305+00:00",
     "frage_a": "Will the Republicans win the Presidency and House, and the Democrats the Senate in 2028?",
     "frage_b": "Which party will win the US House in 2028? - Republican"
+  },
+  "polymarket:7589012__predictit:9185:36773": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten (Kuwait vs. Saudi Arabia)",
+    "checked_at": "2027-01-02T17:09:29.331765+00:00",
+    "frage_a": "Will Kuwait join the Abraham Accords before 2028?",
+    "frage_b": "Will Saudi Arabia join the Abraham Accords before 2028?"
+  },
+  "polymarket:7589016__predictit:9185:36773": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten (Azerbaijan vs. Saudi Arabia)",
+    "checked_at": "2027-01-02T17:09:29.331765+00:00",
+    "frage_a": "Will Azerbaijan join the Abraham Accords before 2028?",
+    "frage_b": "Will Saudi Arabia join the Abraham Accords before 2028?"
+  },
+  "polymarket:7589013__predictit:9185:36773": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten (Syria vs. Saudi Arabia)",
+    "checked_at": "2027-01-02T17:09:29.331765+00:00",
+    "frage_a": "Will Syria join the Abraham Accords before 2028?",
+    "frage_b": "Will Saudi Arabia join the Abraham Accords before 2028?"
   }
 }
