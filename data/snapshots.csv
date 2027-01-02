@@ -19264,3 +19264,5 @@ timestamp,market_id,frage,slug,yes_preis,no_preis,summe,volumen,liquiditaet,end_
 2026-12-31T19:47:15.130210+01:00,8149182,Dylan Harper: Rebounds O/U 7.5,nba-sas-cha-2026-12-31-rebounds-dylan-harper-7pt5,0.075,0.92,0.995,0.0,2094.045,2026-12-31T18:00:00Z,schaetzung
 2026-12-31T22:47:03.866104+01:00,8149121,Spread: Cavaliers (-39.5),nba-lac-cle-2026-12-31-spread-home-39pt5,0.0295,0.97,0.9994999999999999,22.295082,2497.19451,2026-12-31T20:00:00Z,schaetzung
 2027-01-02T02:14:47.696924+01:00,8170595,Kevin Porter Jr.: 3-Pointers Made O/U 1.5,nba-orl-det-2027-01-01-threes-kevin-porter-jr-1pt5,0.11,0.855,0.965,0.0,918.3515,2027-01-02T00:30:00Z,schaetzung
+2027-01-02T16:47:23.147874+01:00,8072191,Woking FC vs. Scunthorpe United FC: Scunthorpe United FC O/U 1.5,enl-wok-scu-2027-01-02-team-total-away-1pt5,0.335,0.66,0.9950000000000001,0.0,668.4064,2027-01-02T15:00:00Z,schaetzung
+2027-01-02T16:47:23.147874+01:00,8116531,3Q Spread: Eagles (-10.5),nfl-phi-sf-2027-01-04-3q-spread-away-10pt5,0.32,0.675,0.9950000000000001,0.0,495.09,2027-01-03T21:25:00Z,schaetzung
