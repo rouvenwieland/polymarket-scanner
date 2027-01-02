@@ -47521,5 +47521,12 @@
     "checked_at": "2027-01-02T17:09:29.331765+00:00",
     "frage_a": "Will Syria join the Abraham Accords before 2028?",
     "frage_b": "Will Saudi Arabia join the Abraham Accords before 2028?"
+  },
+  "polymarket:7592401__predictit:9145:36593": {
+    "same_event": false,
+    "reason": "Unterschiedliche Kandidaten: Diddy vs. Elon Musk",
+    "checked_at": "2027-01-02T21:02:38.948200+00:00",
+    "frage_a": "Will Trump pardon Diddy before 2028?",
+    "frage_b": "Will Trump pardon Elon Musk before 2028?"
   }
 }
